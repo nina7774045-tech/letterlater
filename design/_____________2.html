@@ -1,0 +1,910 @@
+<!DOCTYPE html><html lang="zh-Hant"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>秋信 — 情境故事與結局</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="76058370f1356484===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#D99B52',
+        'light-primary': '#9C3F09',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#BC5722',
+        'light-on-primary-container': '#FFFBFF',
+        'light-secondary': '#556343',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#D5E6BD',
+        'light-on-secondary-container': '#596747',
+        'light-tertiary': '#006482',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#007EA3',
+        'light-on-tertiary-container': '#FBFDFF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FDF9F1',
+        'light-on-background': '#1C1C17',
+        'light-surface': '#FDF9F1',
+        'light-surface-dim': '#DDDAD2',
+        'light-surface-bright': '#FDF9F1',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F7F3EB',
+        'light-surface-container': '#F1EDE6',
+        'light-surface-container-high': '#ECE8E0',
+        'light-surface-container-highest': '#E6E2DA',
+        'light-on-surface': '#1C1C17',
+        'light-surface-variant': '#FADCD1',
+        'light-on-surface-variant': '#56423A',
+        'light-outline': '#8A7268',
+        'light-outline-variant': '#DDC1B5',
+        'light-inverse-surface': '#31302B',
+        'light-inverse-on-surface': '#F4F0E8',
+        'light-inverse-primary': '#FFB595',
+        'dark-primary': '#FFB595',
+        'dark-on-primary': '#571E00',
+        'dark-primary-container': '#E0723B',
+        'dark-on-primary-container': '#200700',
+        'dark-secondary': '#BCCCA5',
+        'dark-on-secondary': '#273418',
+        'dark-secondary-container': '#3D4B2D',
+        'dark-on-secondary-container': '#ABBB94',
+        'dark-tertiary': '#73D2FC',
+        'dark-on-tertiary': '#003547',
+        'dark-tertiary-container': '#329BC3',
+        'dark-on-tertiary-container': '#001119',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#14130F',
+        'dark-on-background': '#E6E2DA',
+        'dark-surface': '#14130F',
+        'dark-surface-dim': '#14130F',
+        'dark-surface-bright': '#3A3934',
+        'dark-surface-container-lowest': '#0F0E0A',
+        'dark-surface-container-low': '#1C1C17',
+        'dark-surface-container': '#20201B',
+        'dark-surface-container-high': '#2B2A25',
+        'dark-surface-container-highest': '#363530',
+        'dark-on-surface': '#E6E2DA',
+        'dark-surface-variant': '#56423A',
+        'dark-on-surface-variant': '#DDC1B5',
+        'dark-outline': '#A58B81',
+        'dark-outline-variant': '#56423A',
+        'dark-inverse-surface': '#E6E2DA',
+        'dark-inverse-on-surface': '#31302B',
+        'dark-inverse-primary': '#9F420C',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '28px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'display': ['"Noto Serif TC"', 'sans-serif'],
+        'headline': ['"Noto Serif TC"', 'sans-serif'],
+        'title': ['"Noto Sans TC"', 'sans-serif'],
+        'body': ['"Noto Sans TC"', 'sans-serif'],
+        'label': ['"Noto Sans TC"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0.2px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0.2px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '320ms',
+        'surface-exit': '200ms',
+        'letter-send': '650ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+        'letter-send': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.22, 1, 0.36, 1)',
+        'surface-exit': 'cubic-bezier(0.4, 0, 1, 1)',
+        'letter-send': 'cubic-bezier(0.22, 1, 0.36, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com?family=JetBrains+Mono:wght@500&amp;family=Noto+Sans+TC:wght@400;500;600;700&amp;family=Noto+Serif+TC:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+
+    @keyframes pinkPetalFall {
+      0% {
+        transform: translate3d(0, -10vh, 0) rotate(0deg) scale(0.9);
+        opacity: 0;
+      }
+      12% {
+        opacity: 0.95;
+      }
+      50% {
+        transform: translate3d(28px, 50vh, 0) rotate(190deg) scale(1);
+        opacity: 0.9;
+      }
+      100% {
+        transform: translate3d(-24px, 108vh, 0) rotate(400deg) scale(0.85);
+        opacity: 0;
+      }
+    }
+
+    .pink-petal {
+      position: fixed;
+      top: -24px;
+      border-radius: 75% 25% 75% 25%;
+      pointer-events: none;
+      animation: pinkPetalFall var(--fall-dur, 4200ms) cubic-bezier(0.25, 0.46, 0.45, 0.94) var(--fall-delay, 0ms) forwards;
+    }
+
+    .petal-pink-1 { background-color: #F9B8C6; }
+    .petal-pink-2 { background-color: #F48FA8; }
+    .petal-pink-3 { background-color: #FADADD; }
+    .petal-pink-4 { background-color: #EE7A98; }
+
+    @media (prefers-reduced-motion: reduce) {
+      .pink-petal {
+        animation: none !important;
+        opacity: 0 !important;
+      }
+    }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+
+  <!-- Full-Screen Pink Petal Confetti Layer -->
+  <div id="confetti-layer" aria-hidden="true" class="pointer-events-none fixed inset-0 z-50 overflow-hidden"><span class="pink-petal petal-pink-1" style="width: 15px; height: 20px; left: 79vw; --fall-dur: 5776ms; --fall-delay: 692ms;"></span><span class="pink-petal petal-pink-2" style="width: 10px; height: 14px; left: 48vw; --fall-dur: 5422ms; --fall-delay: 1933ms;"></span><span class="pink-petal petal-pink-3" style="width: 11px; height: 15px; left: 24vw; --fall-dur: 4679ms; --fall-delay: 1750ms;"></span><span class="pink-petal petal-pink-4" style="width: 13px; height: 18px; left: 5vw; --fall-dur: 5696ms; --fall-delay: 620ms;"></span><span class="pink-petal petal-pink-1" style="width: 11px; height: 15px; left: 40vw; --fall-dur: 3662ms; --fall-delay: 314ms;"></span><span class="pink-petal petal-pink-2" style="width: 16px; height: 22px; left: 20vw; --fall-dur: 5381ms; --fall-delay: 344ms;"></span><span class="pink-petal petal-pink-3" style="width: 15px; height: 20px; left: 41vw; --fall-dur: 4231ms; --fall-delay: 309ms;"></span><span class="pink-petal petal-pink-4" style="width: 16px; height: 22px; left: 4vw; --fall-dur: 4938ms; --fall-delay: 401ms;"></span><span class="pink-petal petal-pink-1" style="width: 10px; height: 14px; left: 26vw; --fall-dur: 4146ms; --fall-delay: 1794ms;"></span><span class="pink-petal petal-pink-2" style="width: 11px; height: 15px; left: 59vw; --fall-dur: 4002ms; --fall-delay: 104ms;"></span><span class="pink-petal petal-pink-3" style="width: 17px; height: 23px; left: 31vw; --fall-dur: 5273ms; --fall-delay: 405ms;"></span><span class="pink-petal petal-pink-4" style="width: 12px; height: 16px; left: 93vw; --fall-dur: 4217ms; --fall-delay: 2265ms;"></span><span class="pink-petal petal-pink-1" style="width: 11px; height: 15px; left: 92vw; --fall-dur: 5002ms; --fall-delay: 1133ms;"></span><span class="pink-petal petal-pink-2" style="width: 13px; height: 18px; left: 9vw; --fall-dur: 4707ms; --fall-delay: 155ms;"></span><span class="pink-petal petal-pink-3" style="width: 11px; height: 15px; left: 60vw; --fall-dur: 5088ms; --fall-delay: 1334ms;"></span><span class="pink-petal petal-pink-4" style="width: 10px; height: 14px; left: 75vw; --fall-dur: 4071ms; --fall-delay: 427ms;"></span><span class="pink-petal petal-pink-1" style="width: 13px; height: 18px; left: 59vw; --fall-dur: 3853ms; --fall-delay: 2071ms;"></span><span class="pink-petal petal-pink-2" style="width: 18px; height: 24px; left: 95vw; --fall-dur: 3880ms; --fall-delay: 786ms;"></span><span class="pink-petal petal-pink-3" style="width: 11px; height: 15px; left: 19vw; --fall-dur: 4770ms; --fall-delay: 833ms;"></span><span class="pink-petal petal-pink-4" style="width: 17px; height: 23px; left: 32vw; --fall-dur: 4636ms; --fall-delay: 546ms;"></span><span class="pink-petal petal-pink-1" style="width: 15px; height: 20px; left: 50vw; --fall-dur: 5055ms; --fall-delay: 2311ms;"></span><span class="pink-petal petal-pink-2" style="width: 15px; height: 20px; left: 80vw; --fall-dur: 3958ms; --fall-delay: 2514ms;"></span><span class="pink-petal petal-pink-3" style="width: 14px; height: 19px; left: 7vw; --fall-dur: 4859ms; --fall-delay: 486ms;"></span><span class="pink-petal petal-pink-4" style="width: 17px; height: 23px; left: 48vw; --fall-dur: 3922ms; --fall-delay: 357ms;"></span><span class="pink-petal petal-pink-1" style="width: 15px; height: 20px; left: 18vw; --fall-dur: 3713ms; --fall-delay: 624ms;"></span><span class="pink-petal petal-pink-2" style="width: 14px; height: 19px; left: 83vw; --fall-dur: 4413ms; --fall-delay: 257ms;"></span><span class="pink-petal petal-pink-3" style="width: 15px; height: 20px; left: 31vw; --fall-dur: 3475ms; --fall-delay: 2333ms;"></span><span class="pink-petal petal-pink-4" style="width: 15px; height: 20px; left: 57vw; --fall-dur: 3764ms; --fall-delay: 1046ms;"></span><span class="pink-petal petal-pink-1" style="width: 13px; height: 18px; left: 85vw; --fall-dur: 4462ms; --fall-delay: 1803ms;"></span><span class="pink-petal petal-pink-2" style="width: 12px; height: 16px; left: 50vw; --fall-dur: 5685ms; --fall-delay: 340ms;"></span><span class="pink-petal petal-pink-3" style="width: 14px; height: 19px; left: 41vw; --fall-dur: 3535ms; --fall-delay: 2505ms;"></span><span class="pink-petal petal-pink-4" style="width: 17px; height: 23px; left: 78vw; --fall-dur: 5781ms; --fall-delay: 214ms;"></span><span class="pink-petal petal-pink-1" style="width: 15px; height: 20px; left: 52vw; --fall-dur: 4441ms; --fall-delay: 1790ms;"></span><span class="pink-petal petal-pink-2" style="width: 18px; height: 24px; left: 52vw; --fall-dur: 4364ms; --fall-delay: 604ms;"></span><span class="pink-petal petal-pink-3" style="width: 17px; height: 23px; left: 61vw; --fall-dur: 5659ms; --fall-delay: 436ms;"></span><span class="pink-petal petal-pink-4" style="width: 15px; height: 20px; left: 51vw; --fall-dur: 5200ms; --fall-delay: 1611ms;"></span><span class="pink-petal petal-pink-1" style="width: 13px; height: 18px; left: 65vw; --fall-dur: 4737ms; --fall-delay: 737ms;"></span><span class="pink-petal petal-pink-2" style="width: 10px; height: 14px; left: 82vw; --fall-dur: 4569ms; --fall-delay: 1057ms;"></span><span class="pink-petal petal-pink-3" style="width: 17px; height: 23px; left: 64vw; --fall-dur: 4090ms; --fall-delay: 1474ms;"></span><span class="pink-petal petal-pink-4" style="width: 14px; height: 19px; left: 28vw; --fall-dur: 4994ms; --fall-delay: 1980ms;"></span><span class="pink-petal petal-pink-1" style="width: 15px; height: 20px; left: 18vw; --fall-dur: 5039ms; --fall-delay: 1924ms;"></span><span class="pink-petal petal-pink-2" style="width: 13px; height: 18px; left: 79vw; --fall-dur: 5635ms; --fall-delay: 1760ms;"></span><span class="pink-petal petal-pink-3" style="width: 16px; height: 22px; left: 66vw; --fall-dur: 4320ms; --fall-delay: 1909ms;"></span><span class="pink-petal petal-pink-4" style="width: 15px; height: 20px; left: 10vw; --fall-dur: 4754ms; --fall-delay: 2585ms;"></span><span class="pink-petal petal-pink-1" style="width: 17px; height: 23px; left: 98vw; --fall-dur: 5056ms; --fall-delay: 348ms;"></span><span class="pink-petal petal-pink-2" style="width: 10px; height: 14px; left: 50vw; --fall-dur: 4785ms; --fall-delay: 241ms;"></span><span class="pink-petal petal-pink-3" style="width: 14px; height: 19px; left: 96vw; --fall-dur: 3622ms; --fall-delay: 133ms;"></span><span class="pink-petal petal-pink-4" style="width: 17px; height: 23px; left: 28vw; --fall-dur: 4208ms; --fall-delay: 445ms;"></span><span class="pink-petal petal-pink-1" style="width: 17px; height: 23px; left: 76vw; --fall-dur: 5710ms; --fall-delay: 703ms;"></span><span class="pink-petal petal-pink-2" style="width: 12px; height: 16px; left: 91vw; --fall-dur: 4708ms; --fall-delay: 1943ms;"></span><span class="pink-petal petal-pink-3" style="width: 18px; height: 24px; left: 80vw; --fall-dur: 4124ms; --fall-delay: 698ms;"></span><span class="pink-petal petal-pink-4" style="width: 13px; height: 18px; left: 80vw; --fall-dur: 3890ms; --fall-delay: 949ms;"></span><span class="pink-petal petal-pink-1" style="width: 15px; height: 20px; left: 34vw; --fall-dur: 5749ms; --fall-delay: 591ms;"></span><span class="pink-petal petal-pink-2" style="width: 10px; height: 14px; left: 81vw; --fall-dur: 4858ms; --fall-delay: 1295ms;"></span><span class="pink-petal petal-pink-3" style="width: 16px; height: 22px; left: 61vw; --fall-dur: 4401ms; --fall-delay: 1544ms;"></span><span class="pink-petal petal-pink-4" style="width: 14px; height: 19px; left: 44vw; --fall-dur: 5550ms; --fall-delay: 1150ms;"></span><span class="pink-petal petal-pink-1" style="width: 16px; height: 22px; left: 0vw; --fall-dur: 4220ms; --fall-delay: 1636ms;"></span><span class="pink-petal petal-pink-2" style="width: 17px; height: 23px; left: 86vw; --fall-dur: 5442ms; --fall-delay: 2540ms;"></span><span class="pink-petal petal-pink-3" style="width: 10px; height: 14px; left: 71vw; --fall-dur: 3514ms; --fall-delay: 2048ms;"></span><span class="pink-petal petal-pink-4" style="width: 17px; height: 23px; left: 53vw; --fall-dur: 4509ms; --fall-delay: 1998ms;"></span><span class="pink-petal petal-pink-1" style="width: 10px; height: 14px; left: 7vw; --fall-dur: 5196ms; --fall-delay: 1439ms;"></span><span class="pink-petal petal-pink-2" style="width: 17px; height: 23px; left: 49vw; --fall-dur: 4122ms; --fall-delay: 1444ms;"></span><span class="pink-petal petal-pink-3" style="width: 14px; height: 19px; left: 12vw; --fall-dur: 4582ms; --fall-delay: 870ms;"></span><span class="pink-petal petal-pink-4" style="width: 15px; height: 20px; left: 85vw; --fall-dur: 3852ms; --fall-delay: 631ms;"></span></div>
+
+  <div class="min-h-screen max-w-md mx-auto bg-light-surface flex flex-col justify-between pb-gutter-xl relative">
+
+    <!-- Contextual Header -->
+    <header class="px-page-margin pt-gutter-lg pb-gutter-md flex items-center justify-between gap-gutter-sm">
+      <!-- COMPONENT: button-icon -->
+      <button id="btn-prev-scene" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="回到上一幕" class="inline-flex items-center justify-center w-11 h-11 rounded-full bg-light-surface-container-low text-light-on-surface-variant border border-light-outline-variant/50 hover:bg-light-surface-container active:scale-95 transition-transform duration-state-change ease-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+        <span class="material-symbols-outlined text-[20px]" aria-hidden="true">arrow_back</span>
+      </button>
+
+      <div class="flex flex-col items-center">
+        <span id="header-progress-label" data-design-text-token="label-sm" class="font-label text-label-sm text-light-secondary">故事結局</span>
+        <h1 data-design-text-token="title-md" class="font-headline text-title-md text-light-on-surface">沉浸情境故事</h1>
+      </div>
+
+      <!-- COMPONENT: button-icon -->
+      <button id="btn-random-scenario" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="隨機切換主題情境" class="inline-flex items-center justify-center w-11 h-11 rounded-full bg-light-surface-container-low text-light-on-surface-variant border border-light-outline-variant/50 hover:bg-light-surface-container active:scale-95 transition-transform duration-state-change ease-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+        <span class="material-symbols-outlined text-[20px]" aria-hidden="true">shuffle</span>
+      </button>
+    </header>
+
+    <!-- Main Content -->
+    <main class="px-page-margin flex flex-col gap-gutter-md flex-1">
+
+      <!-- Theme Selector Chips -->
+      <section aria-label="主題情境切換" class="flex flex-wrap items-center gap-gutter-sm">
+        <button data-scenario-index="0" data-component-id="chip-filter-selected" data-component-type="chip" data-component-variant="filter" aria-pressed="true" type="button" class="scenario-tab inline-flex items-center px-gutter-md py-gutter-xs min-h-[36px] rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm transition-colors duration-state-change">
+          <span data-design-text-token="label-sm">秋夜的長談</span>
+        </button>
+        <button data-scenario-index="1" data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" aria-pressed="false" type="button" class="scenario-tab inline-flex items-center px-gutter-md py-gutter-xs min-h-[36px] rounded-full bg-light-surface-container-low text-light-on-surface-variant border border-light-outline-variant/60 font-label text-label-sm hover:bg-light-surface-container transition-colors duration-state-change">
+          <span data-design-text-token="label-sm">深夜的已讀不回</span>
+        </button>
+        <button data-scenario-index="2" data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" aria-pressed="false" type="button" class="scenario-tab inline-flex items-center px-gutter-md py-gutter-xs min-h-[36px] rounded-full bg-light-surface-container-low text-light-on-surface-variant border border-light-outline-variant/60 font-label text-label-sm hover:bg-light-surface-container transition-colors duration-state-change">
+          <span data-design-text-token="label-sm">週末的各自忙碌</span>
+        </button>
+      </section>
+
+      <!-- 5-Step Progress Dots -->
+      <div id="progress-bar-row" class="flex items-center justify-between gap-gutter-sm px-gutter-xs hidden">
+        <div class="flex items-center gap-gutter-xs flex-1" aria-hidden="true">
+          <span class="step-dot h-1.5 flex-1 rounded-full bg-light-primary transition-colors duration-state-change"></span>
+          <span class="step-dot h-1.5 flex-1 rounded-full transition-colors duration-state-change bg-light-primary"></span>
+          <span class="step-dot h-1.5 flex-1 rounded-full transition-colors duration-state-change bg-light-primary"></span>
+          <span class="step-dot h-1.5 flex-1 rounded-full transition-colors duration-state-change bg-light-primary"></span>
+          <span class="step-dot h-1.5 flex-1 rounded-full transition-colors duration-state-change bg-light-primary"></span>
+        </div>
+        <span id="scene-time-label" data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">隔天 08:15</span>
+      </div>
+
+      <!-- Story Prompt View -->
+      <section id="story-stage" aria-labelledby="scenario-title" class="flex-col gap-gutter-md hidden">
+        <!-- COMPONENT: card-elevated -->
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest text-light-on-surface rounded-lg p-gutter-lg border border-light-outline-variant/50 shadow-sm flex flex-col gap-gutter-sm">
+          <header class="flex items-center justify-between gap-gutter-sm">
+            <span id="scenario-theme-tag" data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary">未來承諾 · 誠實對話</span>
+            <span id="scene-location-label" data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">晨光餐桌旁</span>
+          </header>
+
+          <h2 id="scenario-title" data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface text-balance">《秋夜的長談》</h2>
+
+          <p id="scenario-desc" data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">隔天清晨陽光灑進窗邊，桌上放著他早起烤好的吐司與手寫便條。昨晚那場長談還在心裡發酵，你決定在出門前對他說最後一句心裡話：</p>
+        </article>
+
+        <!-- Choices -->
+        <div id="choices-container" class="flex flex-col gap-gutter-sm">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">你的回應會影響接下來的對話走向</span>
+
+          <button data-choice-index="0" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" type="button" class="choice-btn w-full text-left bg-light-surface-container-lowest text-light-on-surface rounded-md p-gutter-md border border-light-outline-variant/50 hover:border-light-primary transition-colors duration-state-change flex items-center justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="title-md" class="choice-title font-title text-title-md text-light-on-surface">「謝謝你昨天接住我的不安，我想和你一起走下去。」</span>
+              <span data-design-text-token="body-md" class="choice-sub font-body text-body-md text-light-on-surface-variant">帶著勇氣與真心，迎接彼此的新階段</span>
+            </div>
+            <span class="material-symbols-outlined text-light-primary text-[20px] shrink-0" aria-hidden="true">chevron_right</span>
+          </button>
+
+          <button data-choice-index="1" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" type="button" class="choice-btn w-full text-left bg-light-surface-container-lowest text-light-on-surface rounded-md p-gutter-md border border-light-outline-variant/50 hover:border-light-primary transition-colors duration-state-change flex items-center justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="title-md" class="choice-title font-title text-title-md text-light-on-surface">「昨天的話我都有放在心裡，我們一步一步慢慢來。」</span>
+              <span data-design-text-token="body-md" class="choice-sub font-body text-body-md text-light-on-surface-variant">不急著決定，讓時間陪你們看清彼此</span>
+            </div>
+            <span class="material-symbols-outlined text-light-on-surface-variant text-[20px] shrink-0" aria-hidden="true">chevron_right</span>
+          </button>
+
+          <button data-choice-index="2" data-component-id="card-interactive-2" data-component-type="card" data-component-variant="interactive" type="button" class="choice-btn w-full text-left bg-light-surface-container-lowest text-light-on-surface rounded-md p-gutter-md border border-light-outline-variant/50 hover:border-light-primary transition-colors duration-state-change flex items-center justify-between gap-gutter-md">
+            <div class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="title-md" class="choice-title font-title text-title-md text-light-on-surface">「我還是需要一點自己的空間整理思緒。」</span>
+              <span data-design-text-token="body-md" class="choice-sub font-body text-body-md text-light-on-surface-variant">誠實承認自己還沒準備好</span>
+            </div>
+            <span class="material-symbols-outlined text-light-on-surface-variant text-[20px] shrink-0" aria-hidden="true">chevron_right</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- Ending View (Hidden until all 5 scenes complete) -->
+      <section id="ending-stage" aria-live="polite" class="flex-col gap-gutter-md flex">
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest text-light-on-surface rounded-lg p-gutter-lg border border-light-outline-variant/50 shadow-sm flex flex-col gap-gutter-md">
+          <header class="flex items-center justify-between gap-gutter-sm">
+            <span id="ending-badge" data-design-text-token="label-sm" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-light-surface-variant text-light-on-surface-variant font-label text-label-sm">
+              <span id="ending-badge-icon" class="material-symbols-outlined text-[14px]" aria-hidden="true">celebration</span>
+              <span id="ending-badge-text" data-design-text-token="label-sm">結婚結局 </span>
+            </span>
+            <button id="btn-replay-music" type="button" class="items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm inline-flex">
+              <span class="material-symbols-outlined text-[14px]" aria-hidden="true">music_note</span>
+              <span id="music-btn-label" data-design-text-token="label-sm">重播鋼琴進行曲</span>
+            </button>
+          </header>
+
+          <div class="flex flex-col gap-gutter-sm">
+            <h2 id="ending-title" data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface text-balance">你們牽起手，走向了結婚的這一天</h2>
+            <p id="ending-body" data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant text-pretty">五個深夜與清晨的誠實對話，讓你們不再只是各自猜測，而是真正看見了彼此的脆弱與堅定。在滿天粉紅花瓣飄落的秋日禮堂裡，樂團奏起悠揚的結婚進行曲，你們笑著交換戒指，約定一起走進往後每一個季節。</p>
+            <p id="ending-caution" data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary pt-gutter-xs">（不過，還是要謹慎思考。）</p>
+          </div>
+
+          <footer class="pt-gutter-sm border-t border-light-outline-variant/30 flex flex-col gap-gutter-sm">
+            <button id="btn-retry-scenario" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm min-h-[44px] rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-lg hover:bg-light-surface-container-high transition-colors duration-state-change">
+              <span data-design-text-token="label-lg">重新體驗這個情境</span>
+            </button>
+          </footer>
+        </article>
+      </section>
+
+    </main>
+
+  </div>
+
+  <script>
+    const scenarios = [
+      {
+        theme: "未來承諾 · 誠實對話",
+        title: "《秋夜的長談》",
+        hasMarriageEnding: true,
+        scenes: [
+          {
+            time: "20:40",
+            location: "巷口路燈下",
+            desc: "微涼的秋夜裡，你們剛吃完晚餐散步回家。走到巷口路燈下時，他忽然放慢腳步，輕聲問你：「最近常在想，你對我們接下來的未來是什麼感覺？」你心頭微微一緊，這時你會怎麼接住這個問題？",
+            choices: [
+              { title: "停下腳步，認真看著他的眼睛", sub: "「其實我也很在乎這件事，我們回家邊喝茶邊聊好嗎？」", score: 2 },
+              { title: "先笑著輕輕帶過", sub: "「突然問這個好正式喔，先回家啦外面有點冷。」", score: 1 },
+              { title: "下意識有點緊張地反問", sub: "「怎麼突然這樣問？是不是你覺得哪裡不對勁？」", score: 0 }
+            ]
+          },
+          {
+            time: "21:10",
+            location: "客廳暖黃燈下",
+            desc: "進門後他泡了兩杯熱麥茶，兩人坐在地毯上。他先開口說起自己其實很怕給不了你足夠的安全感。聽見他這樣坦白，你心裡長期藏著的不安也湧了上來，你會怎麼說？",
+            choices: [
+              { title: "把心裡的脆弱也交給他", sub: "「其實我也常怕自己不夠好，或有一天會突然失去你。」", score: 2 },
+              { title: "只安慰他，把自己的不安收起來", sub: "「你已經做得很好了，不用擔心我。」", score: 1 },
+              { title: "試著轉移話題避免太沉重", sub: "「想這麼多幹嘛，我們現在不是好好的嗎？」", score: 0 }
+            ]
+          },
+          {
+            time: "21:35",
+            location: "沙發靠窗角落",
+            desc: "他安靜地聽完，伸手替你把滑落的毛毯拉好，接著問：「如果以後工作忙、生活步調不太一樣，你最希望我怎麼做，才不會讓你覺得孤單？」",
+            choices: [
+              { title: "具體說出自己需要的小小儀式", sub: "「只要睡前說一聲晚安，或忙完抱我一下，我就會很安心。」", score: 2 },
+              { title: "說自己會盡量配合對方的節奏", sub: "「沒關係，你忙的時候我會自己找事做。」", score: 1 },
+              { title: "覺得承諾太遠，不太敢說出口", sub: "「到時候再說吧，現在講好像也做不到。」", score: 0 }
+            ]
+          },
+          {
+            time: "22:00",
+            location: "陽台微風裡",
+            desc: "夜深了，你們一起站在陽台看遠處的街燈。他輕輕握住你的手說：「如果可以的話，我想把你寫進我往後的每一個秋天。」這句話讓你眼眶微微發熱，你會怎麼回應？",
+            choices: [
+              { title: "回握他的手，說出一樣的願望", sub: "「我也是，我想和你一起練習不怕未來。」", score: 2 },
+              { title: "輕輕靠在他肩上點點頭", sub: "「謝謝你願意這樣對我說，讓我再慢慢消化一下。」", score: 1 },
+              { title: "有點慌張地抽回一點距離", sub: "「你這樣講我壓力好大，萬一以後變了怎麼辦？」", score: 0 }
+            ]
+          },
+          {
+            time: "隔天 08:15",
+            location: "晨光餐桌旁",
+            desc: "隔天清晨陽光灑進窗邊，桌上放著他早起烤好的吐司與手寫便條。昨晚那場長談還在心裡發酵，你決定在出門前對他說最後一句心裡話：",
+            choices: [
+              { title: "「謝謝你昨天接住我的不安，我想和你一起走下去。」", sub: "帶著勇氣與真心，迎接彼此的新階段", score: 2 },
+              { title: "「昨天的話我都有放在心裡，我們一步一步慢慢來。」", sub: "不急著決定，讓時間陪你們看清彼此", score: 1 },
+              { title: "「我還是需要一點自己的空間整理思緒。」", sub: "誠實承認自己還沒準備好", score: 0 }
+            ]
+          }
+        ],
+        endings: {
+          high: {
+            badge: "結婚結局 · 粉紅花瓣祝福",
+            icon: "celebration",
+            title: "你們牽起手，走向了結婚的這一天",
+            body: "五個深夜與清晨的誠實對話，讓你們不再只是各自猜測，而是真正看見了彼此的脆弱與堅定。在滿天粉紅花瓣飄落的秋日禮堂裡，鋼琴奏起悠揚的結婚進行曲，你們笑著交換戒指，約定一起走進往後每一個季節。",
+            caution: "（不過，還是要謹慎思考。）",
+            isMarriage: true
+          },
+          mid: {
+            badge: "溫暖慢行結局",
+            icon: "spa",
+            title: "把承諾留給更踏實的明天",
+            body: "你沒有勉強自己立刻給出答案，而是選擇誠實表達「想慢慢來」的節奏。對方也尊重你的步調，你們在日常的小事裡繼續累積信任與安全感。",
+            caution: "",
+            isMarriage: false
+          },
+          low: {
+            badge: "自我覺察結局",
+            icon: "psychology",
+            title: "先看見心裡那道還沒癒合的防線",
+            body: "每次靠近未來時湧上的退縮，其實都在提醒你過去曾經受過傷。先好好照顧這份害怕失去的心情，當你準備好時，再把真心慢慢打開。",
+            caution: "",
+            isMarriage: false
+          }
+        }
+      },
+      {
+        theme: "依附焦慮 · 訊息空白",
+        title: "《深夜的已讀不回》",
+        hasMarriageEnding: false,
+        scenes: [
+          {
+            time: "23:10",
+            location: "房間書桌前",
+            desc: "你傳了一句「今天加班好累喔，好想聽你的聲音」給對方。螢幕顯示「已讀」，但過了十分鐘依然沒有任何回覆。這時你的第一個反應是？",
+            choices: [
+              { title: "先把手機蓋上，去洗個熱水澡", sub: "讓身體先從緊繃中慢慢放鬆下來", score: 2 },
+              { title: "滑開他的社群動態看看有沒有上線", sub: "忍不住想確認他到底在忙什麼", score: 1 },
+              { title: "立刻再傳一個問號貼圖試探", sub: "心想「為什麼看了不回我？」", score: 0 }
+            ]
+          },
+          {
+            time: "23:25",
+            location: "吹完頭髮後",
+            desc: "走出浴室拿吹風機時，你又瞥了一眼螢幕，依然安靜無聲。腦海開始自動上演「他是不是覺得我太煩」的小劇場，你會怎麼跟自己對話？",
+            choices: [
+              { title: "告訴自己「已讀不代表不愛，可能剛好有急事」", sub: "把事實和腦中的猜測輕輕分開", score: 2 },
+              { title: "點開過去兩人的甜密對話紀錄重看", sub: "想從舊訊息裡找回一點安心感", score: 1 },
+              { title: "越想越委屈，開始懷疑這段關係", sub: "覺得每次都是自己在等對方", score: 0 }
+            ]
+          },
+          {
+            time: "23:45",
+            location: "關燈躺上床",
+            desc: "準備睡覺時，手機忽然震動了一下！對方回了一句簡短的：「剛處理完家裡臨時的事，先睡喔晚安。」語氣看起來有點急促，你會怎麼回？",
+            choices: [
+              { title: "「辛苦了，沒事就好，早點休息喔。」", sub: "明天有精神再好好問他還好嗎", score: 2 },
+              { title: "「好喔，我剛剛還以為你生氣了。」", sub: "順便表達一點點剛才的小失落", score: 1 },
+              { title: "故意也只回一個「嗯」或已讀不回", sub: "想讓對方體會看看等待的感覺", score: 0 }
+            ]
+          },
+          {
+            time: "隔天 12:30",
+            location: "午休咖啡廳",
+            desc: "隔天中午他打來關心你昨天累不累，並解釋昨晚家裡突然跳電忙著處理。聽見他的聲音後，對於昨晚那陣焦慮，你決定怎麼處理？",
+            choices: [
+              { title: "溫柔分享昨晚其實有點擔心", sub: "「昨天看到已讀有點小失落，還好沒事。」", score: 2 },
+              { title: "笑笑說沒事，把不安藏回心裡", sub: "不想顯得自己太敏感或黏人", score: 1 },
+              { title: "語氣帶點抱怨說以後別這樣", sub: "「你下次要忙可以先講一聲嗎？」", score: 0 }
+            ]
+          },
+          {
+            time: "20:00",
+            location: "回家路上",
+            desc: "結束一天的忙碌，你在卡片上記下昨晚到今天的心情變化。這次「已讀不回」的小風波，讓你對自己多了一層什麼認識？",
+            choices: [
+              { title: "我學會先接住自己，再溫柔表達需要", sub: "安全感可以從自己開始建立", score: 2 },
+              { title: "我發現自己很容易被訊息速度影響心情", sub: "開始練習把注意力放回生活", score: 1 },
+              { title: "我其實很害怕被忽略，需要更多練習溝通", sub: "看見了焦慮背後渴望被在乎的心", score: 0 }
+            ]
+          }
+        ],
+        endings: {
+          high: {
+            badge: "自我安頓結局",
+            icon: "local_cafe",
+            title: "你把安全感先留給了自己",
+            body: "這五個時刻裡，你練習把「對方沒回」與「我不被愛」分開。當你先安穩地照顧好自己，關係裡的空白就不再那麼可怕了。",
+            caution: "",
+            isMarriage: false
+          },
+          mid: {
+            badge: "誠實表達結局",
+            icon: "forum",
+            title: "練習把猜測變成溫柔的對話",
+            body: "你看見了自己對訊息節奏的敏感，也開始嘗試用不指責的語氣說出失落。這會是你們建立默契很棒的起點。",
+            caution: "",
+            isMarriage: false
+          },
+          low: {
+            badge: "情緒覺察結局",
+            icon: "psychology",
+            title: "看見焦慮背後想被確認的心",
+            body: "那些試探與冷戰，其實都是害怕失去的保護殼。下次焦慮敲門時，試著先深呼吸一次，問問自己真正需要的是什麼。",
+            caution: "",
+            isMarriage: false
+          }
+        }
+      },
+      {
+        theme: "空間界線 · 各自忙碌",
+        title: "《週末的各自忙碌》",
+        hasMarriageEnding: false,
+        scenes: [
+          {
+            time: "週五 19:30",
+            location: "下班捷運上",
+            desc: "原本以為週六會一起出門，但他傳訊息說：「這週真的有點累，明天想自己在家放空一天。」看見這句話，你心裡有點失落，你會怎麼回？",
+            choices: [
+              { title: "「好呀，這週辛苦了，你好好休息充電！」", sub: "給他空間，也開始計畫自己的週六", score: 2 },
+              { title: "「喔喔好吧，那我也自己在家。」", sub: "答應了但語氣難免有些悶悶的", score: 1 },
+              { title: "「是我最近太常約你，讓你覺得煩嗎？」", sub: "忍不住把對方的疲憊歸因到自己身上", score: 0 }
+            ]
+          },
+          {
+            time: "週六 10:30",
+            location: "晨間陽台",
+            desc: "週六早上醒來，沒有他的早安訊息，手機安安靜靜的。平常這時候你們都在討論早餐吃什麼，面對突然空出來的早晨，你會怎麼安排？",
+            choices: [
+              { title: "去巷口買喜歡的咖啡，逛逛秋日市集", sub: "把這一天當成送給自己的小假期", score: 2 },
+              { title: "待在家滑手機，每半小時看一下他有沒有傳訊", sub: "心思還是圍繞著對方轉", score: 1 },
+              { title: "傳一張自己的自拍問他「在幹嘛呀？」", sub: "想確認對方是否還記得自己", score: 0 }
+            ]
+          },
+          {
+            time: "週六 15:20",
+            location: "午後街角",
+            desc: "下午經過一家你們之前說好要一起吃的肉桂捲店，你心裡突然冒出「如果現在他在身邊就好了」的念頭，這時你會？",
+            choices: [
+              { title: "買兩個帶回家，傳訊息說「先幫你留一份」", sub: "不打擾他的獨處，同時留下一份溫暖", score: 2 },
+              { title: "拍一張店門口的照片傳給他看", sub: "輕輕刷一下存在感", score: 1 },
+              { title: "覺得有點孤單，乾脆轉頭走開不買了", sub: "莫名對這份獨處感到委屈", score: 0 }
+            ]
+          },
+          {
+            time: "週六 20:00",
+            location: "晚餐後",
+            desc: "晚上八點他主動打來，聲音聽起來精神好了很多，笑著說：「今天睡飽了，突然好想你，明天去吃你最喜歡的那家火鍋好不好？」你會怎麼回應？",
+            choices: [
+              { title: "「太好了！我今天也逛得很開心，明天見！」", sub: "分享彼此充飽電後的好心情", score: 2 },
+              { title: "「你終於出現啦，今天都沒什麼消息。」", sub: "半開玩笑地透露白天的想念", score: 1 },
+              { title: "「還好啦，其實我今天心情有點悶。」", sub: "坦白今天因為沒見面而有些低落", score: 0 }
+            ]
+          },
+          {
+            time: "週日 14:00",
+            location: "火鍋店靠窗位",
+            desc: "週日見面時，氣氛溫暖又輕鬆。經歷了這個各自呼吸的週末，你在心裡悄悄為「親密與距離」下了一個新的註解：",
+            choices: [
+              { title: "好的關係，是分開時自在、相聚時開心", sub: "學會信任彼此獨處的時光", score: 2 },
+              { title: "偶爾想念沒關係，但可以事先約好通話時間", sub: "用溫柔的小約定取代猜測", score: 1 },
+              { title: "原來我需要比想像中更多的練習與安全感", sub: "誠實面對自己對陪伴的渴望", score: 0 }
+            ]
+          }
+        ],
+        endings: {
+          high: {
+            badge: "獨立自在結局",
+            icon: "park",
+            title: "各自呼吸，也能安心相愛",
+            body: "你發現當你不再把所有重心都綁在對方身上時，獨處的午後也可以很有滋味，而重逢時的笑容也變得更輕盈。",
+            caution: "",
+            isMarriage: false
+          },
+          mid: {
+            badge: "默契約定結局",
+            icon: "handshake",
+            title: "用溫柔的小約定取代猜測",
+            body: "你們找到了兼顧個人空間與安全感的方法——不需要時時刻刻黏在一起，只要知道晚上彼此都在，就夠安心了。",
+            caution: "",
+            isMarriage: false
+          },
+          low: {
+            badge: "自我覺察結局",
+            icon: "hearing",
+            title: "看見自己對陪伴的深層渴望",
+            body: "失落與委屈並不是錯，它只是告訴你你很重視這段關係。試著多把一點點愛留給自己的週末，你會更有力量去愛人。",
+            caution: "",
+            isMarriage: false
+          }
+        }
+      }
+    ];
+
+    let currentScenarioIndex = 0;
+    let currentSceneIndex = 0;
+    let totalScore = 0;
+    let currentDisplayedChoices = [];
+    let pianoAudioEl = null;
+    let pianoWavDataUri = null;
+    let isMusicPlaying = false;
+
+    function buildPianoWeddingMarchDataUri() {
+      if (pianoWavDataUri) return pianoWavDataUri;
+
+      const sampleRate = 22050;
+      const durationSec = 6.6;
+      const totalSamples = Math.floor(sampleRate * durationSec);
+      const mix = new Float32Array(totalSamples);
+
+      function addPianoNote(freq, startSec, durSec, vel) {
+        const startIdx = Math.floor(startSec * sampleRate);
+        const len = Math.floor((durSec + 0.45) * sampleRate);
+        const endIdx = Math.min(totalSamples, startIdx + len);
+        for (let i = startIdx; i < endIdx; i++) {
+          const t = (i - startIdx) / sampleRate;
+          const attack = Math.min(1, t / 0.008);
+          const decay = Math.exp(-t * (2.6 / Math.max(0.35, durSec)));
+          const env = attack * decay * vel;
+          const w1 = Math.sin(2 * Math.PI * freq * t);
+          const w2 = 0.42 * Math.sin(2 * Math.PI * freq * 2 * t) * Math.exp(-t * 4.5);
+          const w3 = 0.16 * Math.sin(2 * Math.PI * freq * 3 * t) * Math.exp(-t * 7.5);
+          const w4 = 0.06 * Math.sin(2 * Math.PI * freq * 4 * t) * Math.exp(-t * 11.0);
+          mix[i] += (w1 + w2 + w3 + w4) * env;
+        }
+      }
+
+      // Mendelssohn Wedding March (C Major, Solo Grand Piano, ~6.4s)
+      const melodyNotes = [
+        // Phrase 1: Triplet C4 -> C5
+        [261.63, 0.00, 0.14, 0.24], [261.63, 0.14, 0.14, 0.24], [261.63, 0.28, 0.14, 0.26],
+        [523.25, 0.42, 0.65, 0.34],
+        // Phrase 2: Triplet C4 -> C5
+        [261.63, 1.12, 0.14, 0.24], [261.63, 1.26, 0.14, 0.24], [261.63, 1.40, 0.14, 0.26],
+        [523.25, 1.54, 0.65, 0.34],
+        // Phrase 3: Triplet C4 -> C5 - D5 - D5 - E5
+        [261.63, 2.24, 0.14, 0.24], [261.63, 2.38, 0.14, 0.24], [261.63, 2.52, 0.14, 0.26],
+        [523.25, 2.66, 0.38, 0.32], [587.33, 3.06, 0.38, 0.32], [587.33, 3.46, 0.38, 0.32],
+        [659.25, 3.86, 0.58, 0.36],
+        // Phrase 4: Descending C Major Piano Cadence (C5 - A4 - F4 - D4 - C4)
+        [523.25, 4.48, 0.28, 0.30], [440.00, 4.78, 0.28, 0.28], [349.23, 5.08, 0.28, 0.28],
+        [293.66, 5.38, 0.28, 0.28], [261.63, 5.68, 0.85, 0.34]
+      ];
+      melodyNotes.forEach(([f, s, d, v]) => addPianoNote(f, s, d, v));
+
+      // Warm Left-Hand Piano Accompaniment Chords
+      const leftHandChords = [
+        [[130.81, 196.00, 261.63, 329.63], 0.42, 0.65, 0.14],
+        [[130.81, 196.00, 261.63, 329.63], 1.54, 0.65, 0.14],
+        [[130.81, 196.00, 261.63, 329.63], 2.66, 0.38, 0.13],
+        [[146.83, 196.00, 246.94, 392.00], 3.06, 0.78, 0.13],
+        [[130.81, 196.00, 261.63, 329.63], 3.86, 0.58, 0.15],
+        [[174.61, 220.00, 261.63, 349.23], 4.48, 0.58, 0.13],
+        [[146.83, 196.00, 246.94, 392.00], 5.08, 0.58, 0.13],
+        [[130.81, 196.00, 261.63, 329.63, 523.25], 5.68, 0.90, 0.16]
+      ];
+      leftHandChords.forEach(([chord, s, d, v]) => {
+        chord.forEach((f, idx) => addPianoNote(f, s + idx * 0.015, d, v));
+      });
+
+      // Encode 16-bit PCM WAV into base64 data URI
+      const buffer = new ArrayBuffer(44 + totalSamples * 2);
+      const view = new DataView(buffer);
+      function writeStr(offset, str) {
+        for (let i = 0; i < str.length; i++) {
+          view.setUint8(offset + i, str.charCodeAt(i));
+        }
+      }
+      writeStr(0, "RIFF");
+      view.setUint32(4, 36 + totalSamples * 2, true);
+      writeStr(8, "WAVE");
+      writeStr(12, "fmt ");
+      view.setUint32(16, 16, true);
+      view.setUint16(20, 1, true);
+      view.setUint16(22, 1, true);
+      view.setUint32(24, sampleRate, true);
+      view.setUint32(28, sampleRate * 2, true);
+      view.setUint16(32, 2, true);
+      view.setUint16(34, 16, true);
+      writeStr(36, "data");
+      view.setUint32(40, totalSamples * 2, true);
+
+      let offset = 44;
+      for (let i = 0; i < totalSamples; i++) {
+        const clamped = Math.max(-0.95, Math.min(0.95, mix[i]));
+        view.setInt16(offset, Math.round(clamped * 32767), true);
+        offset += 2;
+      }
+
+      const bytes = new Uint8Array(buffer);
+      let binary = "";
+      const chunkSize = 8192;
+      for (let i = 0; i < bytes.length; i += chunkSize) {
+        binary += String.fromCharCode.apply(null, bytes.subarray(i, i + chunkSize));
+      }
+      pianoWavDataUri = "data:audio/wav;base64," + btoa(binary);
+      return pianoWavDataUri;
+    }
+
+    function ensureAudioUnlocked() {
+      try {
+        if (!pianoAudioEl) {
+          pianoAudioEl = new Audio(buildPianoWeddingMarchDataUri());
+          pianoAudioEl.preload = "auto";
+          pianoAudioEl.volume = 0.9;
+          pianoAudioEl.addEventListener("ended", () => {
+            stopOrchestralMarch();
+          });
+        }
+      } catch (e) {}
+    }
+
+    function stopOrchestralMarch() {
+      if (pianoAudioEl) {
+        try {
+          pianoAudioEl.pause();
+          pianoAudioEl.currentTime = 0;
+        } catch (e) {}
+      }
+      isMusicPlaying = false;
+      const label = document.getElementById("music-btn-label");
+      if (label) label.textContent = "重播鋼琴進行曲";
+    }
+
+    function playOrchestralWeddingMarch() {
+      stopOrchestralMarch();
+      ensureAudioUnlocked();
+      if (!pianoAudioEl) return;
+
+      isMusicPlaying = true;
+      const label = document.getElementById("music-btn-label");
+      if (label) label.textContent = "停止鋼琴演奏";
+
+      try {
+        pianoAudioEl.currentTime = 0;
+        const playPromise = pianoAudioEl.play();
+        if (playPromise && typeof playPromise.catch === "function") {
+          playPromise.catch(() => {
+            stopOrchestralMarch();
+          });
+        }
+      } catch (e) {
+        stopOrchestralMarch();
+      }
+    }
+
+    function launchFullScreenPinkPetals() {
+      const layer = document.getElementById("confetti-layer");
+      layer.innerHTML = "";
+      const petalClasses = ["petal-pink-1", "petal-pink-2", "petal-pink-3", "petal-pink-4"];
+      for (let i = 0; i < 64; i++) {
+        const petal = document.createElement("span");
+        const sizeW = Math.round(Math.random() * 8 + 10);
+        const sizeH = Math.round(sizeW * 1.35);
+        petal.className = "pink-petal " + petalClasses[i % petalClasses.length];
+        petal.style.width = sizeW + "px";
+        petal.style.height = sizeH + "px";
+        petal.style.left = Math.round(Math.random() * 98) + "vw";
+        petal.style.setProperty("--fall-dur", Math.round(Math.random() * 2400 + 3400) + "ms");
+        petal.style.setProperty("--fall-delay", Math.round(Math.random() * 2600) + "ms");
+        layer.appendChild(petal);
+      }
+    }
+
+    function renderScene() {
+      const scenario = scenarios[currentScenarioIndex];
+      const scene = scenario.scenes[currentSceneIndex];
+
+      document.getElementById("header-progress-label").textContent =
+        "第 " + (currentSceneIndex + 1) + " 幕 · 共 " + scenario.scenes.length + " 幕";
+      document.getElementById("scene-time-label").textContent = scene.time;
+      document.getElementById("scenario-theme-tag").textContent = scenario.theme;
+      document.getElementById("scene-location-label").textContent = scene.location;
+      document.getElementById("scenario-title").textContent = scenario.title;
+      document.getElementById("scenario-desc").textContent = scene.desc;
+
+      document.querySelectorAll(".step-dot").forEach((dot, idx) => {
+        const active = idx <= currentSceneIndex;
+        dot.classList.toggle("bg-light-primary", active);
+        dot.classList.toggle("bg-light-surface-container-highest", !active);
+      });
+
+      currentDisplayedChoices = scene.choices.slice();
+      for (let i = currentDisplayedChoices.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        const tmp = currentDisplayedChoices[i];
+        currentDisplayedChoices[i] = currentDisplayedChoices[j];
+        currentDisplayedChoices[j] = tmp;
+      }
+
+      const choiceBtns = document.querySelectorAll(".choice-btn");
+      choiceBtns.forEach((btn, i) => {
+        btn.querySelector(".choice-title").textContent = currentDisplayedChoices[i].title;
+        btn.querySelector(".choice-sub").textContent = currentDisplayedChoices[i].sub;
+      });
+
+      document.getElementById("confetti-layer").innerHTML = "";
+      document.getElementById("progress-bar-row").classList.remove("hidden");
+      document.getElementById("story-stage").classList.remove("hidden");
+      document.getElementById("story-stage").classList.add("flex");
+      document.getElementById("ending-stage").classList.add("hidden");
+      document.getElementById("ending-stage").classList.remove("flex");
+    }
+
+    function selectScenario(index) {
+      stopOrchestralMarch();
+      document.getElementById("confetti-layer").innerHTML = "";
+      currentScenarioIndex = index;
+      currentSceneIndex = 0;
+      totalScore = 0;
+
+      document.querySelectorAll(".scenario-tab").forEach((tab, i) => {
+        const active = i === index;
+        tab.setAttribute("aria-pressed", active ? "true" : "false");
+        tab.classList.toggle("bg-light-secondary-container", active);
+        tab.classList.toggle("text-light-on-secondary-container", active);
+        tab.classList.toggle("bg-light-surface-container-low", !active);
+        tab.classList.toggle("text-light-on-surface-variant", !active);
+        tab.classList.toggle("border", !active);
+        tab.classList.toggle("border-light-outline-variant/60", !active);
+      });
+
+      renderScene();
+    }
+
+    function showEnding() {
+      const scenario = scenarios[currentScenarioIndex];
+      let ending;
+      if (totalScore >= 8) {
+        ending = scenario.endings.high;
+      } else if (totalScore >= 4) {
+        ending = scenario.endings.mid;
+      } else {
+        ending = scenario.endings.low;
+      }
+
+      document.getElementById("progress-bar-row").classList.add("hidden");
+      document.getElementById("story-stage").classList.add("hidden");
+      document.getElementById("story-stage").classList.remove("flex");
+
+      const endingStage = document.getElementById("ending-stage");
+      endingStage.classList.remove("hidden");
+      endingStage.classList.add("flex");
+      document.getElementById("header-progress-label").textContent = "故事結局";
+
+      document.getElementById("ending-badge-icon").textContent = ending.icon;
+      document.getElementById("ending-badge-text").textContent = ending.badge;
+      document.getElementById("ending-title").textContent = ending.title;
+      document.getElementById("ending-body").textContent = ending.body;
+
+      const cautionEl = document.getElementById("ending-caution");
+      const musicBtn = document.getElementById("btn-replay-music");
+      if (ending.isMarriage) {
+        cautionEl.textContent = ending.caution;
+        cautionEl.classList.remove("hidden");
+        musicBtn.classList.remove("hidden");
+        musicBtn.classList.add("inline-flex");
+        launchFullScreenPinkPetals();
+        playOrchestralWeddingMarch();
+      } else {
+        cautionEl.classList.add("hidden");
+        musicBtn.classList.add("hidden");
+        musicBtn.classList.remove("inline-flex");
+      }
+    }
+
+    document.querySelectorAll(".scenario-tab").forEach((tab) => {
+      tab.addEventListener("click", () => {
+        selectScenario(Number(tab.dataset.scenarioIndex));
+      });
+    });
+
+    document.getElementById("btn-random-scenario").addEventListener("click", () => {
+      const next = (currentScenarioIndex + 1) % scenarios.length;
+      selectScenario(next);
+    });
+
+    document.getElementById("btn-prev-scene").addEventListener("click", () => {
+      if (!document.getElementById("ending-stage").classList.contains("hidden")) {
+        stopOrchestralMarch();
+        document.getElementById("confetti-layer").innerHTML = "";
+        currentSceneIndex = scenarios[currentScenarioIndex].scenes.length - 1;
+        renderScene();
+        return;
+      }
+      if (currentSceneIndex > 0) {
+        currentSceneIndex -= 1;
+        renderScene();
+      }
+    });
+
+    document.querySelectorAll(".choice-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        ensureAudioUnlocked();
+        const chosen = currentDisplayedChoices[Number(btn.dataset.choiceIndex)];
+        totalScore += chosen.score;
+
+        if (currentSceneIndex < scenarios[currentScenarioIndex].scenes.length - 1) {
+          currentSceneIndex += 1;
+          renderScene();
+        } else {
+          showEnding();
+        }
+      });
+    });
+
+    document.getElementById("btn-replay-music").addEventListener("click", () => {
+      if (isMusicPlaying) {
+        stopOrchestralMarch();
+      } else {
+        launchFullScreenPinkPetals();
+        playOrchestralWeddingMarch();
+      }
+    });
+
+    document.getElementById("btn-retry-scenario").addEventListener("click", () => {
+      selectScenario(currentScenarioIndex);
+    });
+
+    renderScene();
+  </script>
+
+
+
+</body></html>

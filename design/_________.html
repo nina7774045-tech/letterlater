@@ -1,0 +1,329 @@
+<!DOCTYPE html><html lang="zh-Hant"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>秋信 — 信箱紀錄</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="76058370f1356484===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#D99B52',
+        'light-primary': '#9C3F09',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#BC5722',
+        'light-on-primary-container': '#FFFBFF',
+        'light-secondary': '#556343',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#D5E6BD',
+        'light-on-secondary-container': '#596747',
+        'light-tertiary': '#006482',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#007EA3',
+        'light-on-tertiary-container': '#FBFDFF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FDF9F1',
+        'light-on-background': '#1C1C17',
+        'light-surface': '#FDF9F1',
+        'light-surface-dim': '#DDDAD2',
+        'light-surface-bright': '#FDF9F1',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F7F3EB',
+        'light-surface-container': '#F1EDE6',
+        'light-surface-container-high': '#ECE8E0',
+        'light-surface-container-highest': '#E6E2DA',
+        'light-on-surface': '#1C1C17',
+        'light-surface-variant': '#FADCD1',
+        'light-on-surface-variant': '#56423A',
+        'light-outline': '#8A7268',
+        'light-outline-variant': '#DDC1B5',
+        'light-inverse-surface': '#31302B',
+        'light-inverse-on-surface': '#F4F0E8',
+        'light-inverse-primary': '#FFB595',
+        'dark-primary': '#FFB595',
+        'dark-on-primary': '#571E00',
+        'dark-primary-container': '#E0723B',
+        'dark-on-primary-container': '#200700',
+        'dark-secondary': '#BCCCA5',
+        'dark-on-secondary': '#273418',
+        'dark-secondary-container': '#3D4B2D',
+        'dark-on-secondary-container': '#ABBB94',
+        'dark-tertiary': '#73D2FC',
+        'dark-on-tertiary': '#003547',
+        'dark-tertiary-container': '#329BC3',
+        'dark-on-tertiary-container': '#001119',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#14130F',
+        'dark-on-background': '#E6E2DA',
+        'dark-surface': '#14130F',
+        'dark-surface-dim': '#14130F',
+        'dark-surface-bright': '#3A3934',
+        'dark-surface-container-lowest': '#0F0E0A',
+        'dark-surface-container-low': '#1C1C17',
+        'dark-surface-container': '#20201B',
+        'dark-surface-container-high': '#2B2A25',
+        'dark-surface-container-highest': '#363530',
+        'dark-on-surface': '#E6E2DA',
+        'dark-surface-variant': '#56423A',
+        'dark-on-surface-variant': '#DDC1B5',
+        'dark-outline': '#A58B81',
+        'dark-outline-variant': '#56423A',
+        'dark-inverse-surface': '#E6E2DA',
+        'dark-inverse-on-surface': '#31302B',
+        'dark-inverse-primary': '#9F420C',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '28px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'display': ['"Noto Serif TC"', 'sans-serif'],
+        'headline': ['"Noto Serif TC"', 'sans-serif'],
+        'title': ['"Noto Sans TC"', 'sans-serif'],
+        'body': ['"Noto Sans TC"', 'sans-serif'],
+        'label': ['"Noto Sans TC"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0.2px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0.2px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '320ms',
+        'surface-exit': '200ms',
+        'letter-send': '650ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+        'letter-send': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.22, 1, 0.36, 1)',
+        'surface-exit': 'cubic-bezier(0.4, 0, 1, 1)',
+        'letter-send': 'cubic-bezier(0.22, 1, 0.36, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500&amp;family=Noto+Sans+TC:wght@400;500;600;700&amp;family=Noto+Serif+TC:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+
+  <div class="min-h-screen max-w-md mx-auto bg-light-surface flex flex-col justify-between pb-24">
+
+    <!-- Top Header (Shell Parity with AutumnLetterHome.html) -->
+    <header class="px-page-margin pt-gutter-lg pb-gutter-md flex flex-col gap-gutter-md">
+      <div class="flex items-center justify-between gap-gutter-sm">
+        <div class="flex items-center gap-gutter-sm">
+          <span class="material-symbols-outlined text-light-primary text-[22px]" aria-hidden="true">local_post_office</span>
+          <span data-design-text-token="title-md" class="font-headline text-title-md text-light-on-surface">秋信</span>
+        </div>
+        <!-- COMPONENT: chip-with-icon -->
+        <button data-component-id="chip-with-icon" data-component-type="chip" data-component-variant="with-icon" type="button" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs min-h-[36px] rounded-full bg-light-surface-variant text-light-on-surface-variant font-label text-label-sm">
+          <span class="material-symbols-outlined text-[16px]" aria-hidden="true">mark_email_read</span>
+          <span data-design-text-token="label-sm" class="tabular-nums">已寄出 3 封信</span>
+        </button>
+      </div>
+
+      <div class="flex flex-col gap-gutter-xs">
+        <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant">MAILBOX ARCHIVE</span>
+        <!-- COMPONENT: typography-display -->
+        <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg-mobile" class="font-display text-display-lg-mobile text-light-on-surface text-balance">信箱紀錄</h1>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+          所有寫給自己的問答卡片、秋日回音、週三塔羅與情境結局，都安靜地收在這裡。
+        </p>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="px-page-margin flex flex-col gap-gutter-md flex-1">
+
+      <!-- Category Filter Chips -->
+      <section aria-label="篩選紀錄類型" class="flex flex-wrap items-center gap-gutter-sm">
+        <button data-filter="all" data-component-id="chip-filter-selected" data-component-type="chip" data-component-variant="filter" aria-pressed="true" type="button" class="filter-chip inline-flex items-center px-gutter-md py-gutter-xs min-h-[36px] rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm transition-colors duration-state-change">
+          <span data-design-text-token="label-sm">全部</span>
+        </button>
+        <button data-filter="letter" data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" aria-pressed="false" type="button" class="filter-chip inline-flex items-center px-gutter-md py-gutter-xs min-h-[36px] rounded-full bg-light-surface-container-low text-light-on-surface-variant border border-light-outline-variant/60 font-label text-label-sm hover:bg-light-surface-container transition-colors duration-state-change">
+          <span data-design-text-token="label-sm">問答回音</span>
+        </button>
+        <button data-filter="tarot" data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" aria-pressed="false" type="button" class="filter-chip inline-flex items-center px-gutter-md py-gutter-xs min-h-[36px] rounded-full bg-light-surface-container-low text-light-on-surface-variant border border-light-outline-variant/60 font-label text-label-sm hover:bg-light-surface-container transition-colors duration-state-change">
+          <span data-design-text-token="label-sm">週三塔羅</span>
+        </button>
+        <button data-filter="story" data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" aria-pressed="false" type="button" class="filter-chip inline-flex items-center px-gutter-md py-gutter-xs min-h-[36px] rounded-full bg-light-surface-container-low text-light-on-surface-variant border border-light-outline-variant/60 font-label text-label-sm hover:bg-light-surface-container transition-colors duration-state-change">
+          <span data-design-text-token="label-sm">情境結局</span>
+        </button>
+      </section>
+
+      <!-- Mailbox Cards List -->
+      <section aria-label="歷史紀錄列表" class="flex flex-col gap-gutter-md">
+
+        <!-- 1. Today's Q&A Letter + Echo -->
+        <article data-category="letter" data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="mailbox-item bg-light-surface-container-lowest text-light-on-surface rounded-lg p-gutter-lg border border-light-outline-variant/50 shadow-sm flex flex-col gap-gutter-sm">
+          <header class="flex items-center justify-between gap-gutter-sm">
+            <span data-design-text-token="label-sm" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-light-surface-variant text-light-on-surface-variant font-label text-label-sm">
+              <span class="material-symbols-outlined text-[14px]" aria-hidden="true">mark_email_read</span>
+              <span data-design-text-token="label-sm">已收到回音</span>
+            </span>
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">2026.12.02</span>
+          </header>
+          <h2 data-design-text-token="title-md" class="font-headline text-title-md text-light-on-surface">當對方晚回訊息時，你心裡第一個浮現的念頭是什麼？</h2>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+            「我會忍不住一直看手機，心裡很怕是不是自己做錯了什麼，或他其實沒那麼在意我。」
+          </p>
+          <div class="rounded bg-light-surface-container-low border border-light-outline-variant/40 p-gutter-md flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary">秋日回音</span>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface text-pretty">
+              你害怕的不是訊息太晚，而是怕自己不被放在心上。
+            </p>
+          </div>
+        </article>
+
+        <!-- 2. Wednesday Tarot Card -->
+        <article data-category="tarot" data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="mailbox-item bg-light-surface-container-lowest text-light-on-surface rounded-lg p-gutter-lg border border-light-outline-variant/50 shadow-sm flex flex-col gap-gutter-sm">
+          <header class="flex items-center justify-between gap-gutter-sm">
+            <span data-design-text-token="label-sm" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm">
+              <span class="material-symbols-outlined text-[14px]" aria-hidden="true">auto_awesome</span>
+              <span data-design-text-token="label-sm">星期三塔羅</span>
+            </span>
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">2026.12.02</span>
+          </header>
+          <h2 data-design-text-token="title-md" class="font-headline text-title-md text-light-on-surface">VI · 戀人（正位）</h2>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+            「真正的親密，不是沒有不安，而是願意帶著不安靠近。」
+          </p>
+        </article>
+
+        <!-- 3. Scenario Story Ending -->
+        <article data-category="story" data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="mailbox-item bg-light-surface-container-lowest text-light-on-surface rounded-lg p-gutter-lg border border-light-outline-variant/50 shadow-sm flex flex-col gap-gutter-sm">
+          <header class="flex items-center justify-between gap-gutter-sm">
+            <span data-design-text-token="label-sm" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-light-surface-variant text-light-on-surface-variant font-label text-label-sm">
+              <span class="material-symbols-outlined text-[14px]" aria-hidden="true">celebration</span>
+              <span data-design-text-token="label-sm">情境結局</span>
+            </span>
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">2026.12.02</span>
+          </header>
+          <h2 data-design-text-token="title-md" class="font-headline text-title-md text-light-on-surface">《秋夜的長談》· 結婚結局</h2>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+            「你們牽起手，走向了結婚的這一天。（不過，還是要謹慎思考。）」
+          </p>
+        </article>
+
+        <!-- 4. Yesterday's Q&A Card -->
+        <article data-category="letter" data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="mailbox-item bg-light-surface-container-lowest text-light-on-surface rounded-lg p-gutter-lg border border-light-outline-variant/50 shadow-sm flex flex-col gap-gutter-sm">
+          <header class="flex items-center justify-between gap-gutter-sm">
+            <span data-design-text-token="label-sm" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-light-surface-container text-light-on-surface-variant font-label text-label-sm">
+              <span class="material-symbols-outlined text-[14px]" aria-hidden="true">mail</span>
+              <span data-design-text-token="label-sm">給自己的安心回信</span>
+            </span>
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">2026.12.01</span>
+          </header>
+          <h2 data-design-text-token="title-md" class="font-headline text-title-md text-light-on-surface">昨日心事卡片</h2>
+          <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+            「其實我擔心的不是他沒有馬上回，而是自己是不是不夠重要。」
+          </p>
+        </article>
+
+      </section>
+
+    </main>
+
+    <!-- Minimal Bottom Tab Navigation (Shell Parity, 信箱紀錄 Active) -->
+    <nav aria-label="主要導覽" class="fixed bottom-0 left-0 right-0 z-30 bg-light-surface-container-lowest border-t border-light-outline-variant/40">
+      <div class="max-w-md mx-auto grid grid-cols-3 h-16 items-center px-gutter-md">
+        <a href="#home" class="flex flex-col items-center justify-center gap-gutter-xs text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[22px]" aria-hidden="true">home</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">首頁</span>
+        </a>
+        <a href="#mailbox" aria-current="page" class="flex flex-col items-center justify-center gap-gutter-xs text-light-primary">
+          <span class="material-symbols-outlined text-[22px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">mail</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">信箱紀錄</span>
+        </a>
+        <a href="#stories" class="flex flex-col items-center justify-center gap-gutter-xs text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[22px]" aria-hidden="true">auto_stories</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">情境故事</span>
+        </a>
+      </div>
+    </nav>
+
+  </div>
+
+  <script>
+    const filterChips = document.querySelectorAll(".filter-chip");
+    const mailboxItems = document.querySelectorAll(".mailbox-item");
+
+    filterChips.forEach((chip) => {
+      chip.addEventListener("click", () => {
+        const selected = chip.dataset.filter;
+        filterChips.forEach((c) => {
+          const active = c === chip;
+          c.setAttribute("aria-pressed", active ? "true" : "false");
+          c.classList.toggle("bg-light-secondary-container", active);
+          c.classList.toggle("text-light-on-secondary-container", active);
+          c.classList.toggle("bg-light-surface-container-low", !active);
+          c.classList.toggle("text-light-on-surface-variant", !active);
+          c.classList.toggle("border", !active);
+          c.classList.toggle("border-light-outline-variant/60", !active);
+        });
+
+        mailboxItems.forEach((item) => {
+          const match = selected === "all" || item.dataset.category === selected;
+          item.classList.toggle("hidden", !match);
+          item.classList.toggle("flex", match);
+        });
+      });
+    });
+  </script>
+
+
+
+</body></html>

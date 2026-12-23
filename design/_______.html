@@ -1,0 +1,424 @@
+<!DOCTYPE html><html lang="zh-Hant"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>秋信 — 首頁</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="76058370f1356484===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#D99B52',
+        'light-primary': '#9C3F09',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#BC5722',
+        'light-on-primary-container': '#FFFBFF',
+        'light-secondary': '#556343',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#D5E6BD',
+        'light-on-secondary-container': '#596747',
+        'light-tertiary': '#006482',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#007EA3',
+        'light-on-tertiary-container': '#FBFDFF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FDF9F1',
+        'light-on-background': '#1C1C17',
+        'light-surface': '#FDF9F1',
+        'light-surface-dim': '#DDDAD2',
+        'light-surface-bright': '#FDF9F1',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F7F3EB',
+        'light-surface-container': '#F1EDE6',
+        'light-surface-container-high': '#ECE8E0',
+        'light-surface-container-highest': '#E6E2DA',
+        'light-on-surface': '#1C1C17',
+        'light-surface-variant': '#FADCD1',
+        'light-on-surface-variant': '#56423A',
+        'light-outline': '#8A7268',
+        'light-outline-variant': '#DDC1B5',
+        'light-inverse-surface': '#31302B',
+        'light-inverse-on-surface': '#F4F0E8',
+        'light-inverse-primary': '#FFB595',
+        'dark-primary': '#FFB595',
+        'dark-on-primary': '#571E00',
+        'dark-primary-container': '#E0723B',
+        'dark-on-primary-container': '#200700',
+        'dark-secondary': '#BCCCA5',
+        'dark-on-secondary': '#273418',
+        'dark-secondary-container': '#3D4B2D',
+        'dark-on-secondary-container': '#ABBB94',
+        'dark-tertiary': '#73D2FC',
+        'dark-on-tertiary': '#003547',
+        'dark-tertiary-container': '#329BC3',
+        'dark-on-tertiary-container': '#001119',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#14130F',
+        'dark-on-background': '#E6E2DA',
+        'dark-surface': '#14130F',
+        'dark-surface-dim': '#14130F',
+        'dark-surface-bright': '#3A3934',
+        'dark-surface-container-lowest': '#0F0E0A',
+        'dark-surface-container-low': '#1C1C17',
+        'dark-surface-container': '#20201B',
+        'dark-surface-container-high': '#2B2A25',
+        'dark-surface-container-highest': '#363530',
+        'dark-on-surface': '#E6E2DA',
+        'dark-surface-variant': '#56423A',
+        'dark-on-surface-variant': '#DDC1B5',
+        'dark-outline': '#A58B81',
+        'dark-outline-variant': '#56423A',
+        'dark-inverse-surface': '#E6E2DA',
+        'dark-inverse-on-surface': '#31302B',
+        'dark-inverse-primary': '#9F420C',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '28px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'display': ['"Noto Serif TC"', 'sans-serif'],
+        'headline': ['"Noto Serif TC"', 'sans-serif'],
+        'title': ['"Noto Sans TC"', 'sans-serif'],
+        'body': ['"Noto Sans TC"', 'sans-serif'],
+        'label': ['"Noto Sans TC"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0.2px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0.2px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '320ms',
+        'surface-exit': '200ms',
+        'letter-send': '650ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+        'letter-send': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.22, 1, 0.36, 1)',
+        'surface-exit': 'cubic-bezier(0.4, 0, 1, 1)',
+        'letter-send': 'cubic-bezier(0.22, 1, 0.36, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500&amp;family=Noto+Sans+TC:wght@400;500;600;700&amp;family=Noto+Serif+TC:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    @keyframes letterFlyOut {
+      0% { transform: translateY(0) scale(1); opacity: 1; }
+      40% { transform: translateY(-16px) scale(0.95); opacity: 0.95; }
+      100% { transform: translateY(-140px) scale(0.75); opacity: 0; }
+    }
+    .animate-letter-send {
+      animation: letterFlyOut 650ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .animate-letter-send {
+        animation: none;
+        opacity: 0;
+      }
+    }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+
+  <div class="min-h-screen max-w-md mx-auto bg-light-surface flex flex-col justify-between pb-24">
+
+    <!-- Top Header & Greeting -->
+    <header class="px-page-margin pt-gutter-lg pb-gutter-md flex flex-col gap-gutter-md">
+      <div class="flex items-center justify-between gap-gutter-sm">
+        <div class="flex items-center gap-gutter-sm">
+          <span class="material-symbols-outlined text-light-primary text-[22px]" aria-hidden="true">local_post_office</span>
+          <span data-design-text-token="title-md" class="font-headline text-title-md text-light-on-surface">秋信</span>
+        </div>
+        <!-- COMPONENT: chip-with-icon -->
+        <button data-component-id="chip-with-icon" data-component-type="chip" data-component-variant="with-icon" type="button" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs min-h-[36px] rounded-full bg-light-surface-variant text-light-on-surface-variant font-label text-label-sm">
+          <span class="material-symbols-outlined text-[16px]" aria-hidden="true">mark_email_read</span>
+          <span data-design-text-token="label-sm" class="tabular-nums">已寄出 3 封信</span>
+        </button>
+      </div>
+
+      <!-- Hero Illustration & Gentle Greeting -->
+      <div class="flex flex-col gap-gutter-md">
+        <div class="rounded-lg overflow-hidden border border-light-outline-variant/40 bg-light-surface-container-low">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrBLGHkNJ8iYMCmaHBPbzo8VOm12RFK2yHBPNMZtsJ7B51FhfwJS2PM2Ul8eUSNgB-lUWdslSnQDof7DtPSRQz_sttnVObSqB_nWvZA4kGpNG3H5j-IJM9GmP7SVhmUx2qA4m2DaP9g4LMLVzr5EiKyM8OmLEfQQfwe0s4nCLgbh5aEu-nbsXiOe4Yftluj6cKyOSt_xKBMnhXMukM4DY1OETRuqycKqxzGqzZUWuhTchbkS-ATfemH-haVlgVk" alt="暖秋午後桌上擺放著火漆封蠟的米色信封、乾燥楓葉與溫熱茶杯" class="w-full h-44 object-cover" data-stitch-original-src="e510580336e1cbbb===../../images/autumn_letter_hero.jpg">
+        </div>
+        <div class="flex flex-col gap-gutter-xs">
+          <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">12 月 02 日 · 秋日午後</span>
+          <!-- COMPONENT: typography-display -->
+          <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg-mobile" class="font-display text-display-lg-mobile text-light-on-surface text-balance">今天心裡安靜嗎？</h1>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Content: Dual Feature Stack -->
+    <main class="px-page-margin flex flex-col gap-gutter-lg">
+
+      <!-- 1. Today's Q&A Postcard (Primary Hero Card) -->
+      <section aria-labelledby="section-daily-letter" class="flex flex-col gap-gutter-sm">
+        <div class="flex items-center justify-between gap-gutter-sm">
+          <h2 id="section-daily-letter" data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">今日信箋 · 卡片問答</h2>
+          <!-- COMPONENT: button-icon -->
+          <button id="btn-refresh-prompt" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="換一張問答題卡" class="inline-flex items-center justify-center w-11 h-11 rounded-full bg-light-surface-container-low text-light-on-surface-variant border border-light-outline-variant/50 hover:bg-light-surface-container active:scale-95 transition-transform duration-state-change ease-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">refresh</span>
+          </button>
+        </div>
+
+        <!-- COMPONENT: card-action -->
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-light-surface-container-lowest text-light-on-surface rounded-lg p-gutter-lg border border-light-outline-variant/50 shadow-sm flex flex-col gap-gutter-md">
+          <header class="flex flex-col gap-gutter-xs">
+            <span id="prompt-tag" data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary">依附與安全感</span>
+            <h3 id="prompt-question" data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface text-balance">當對方晚回訊息時，你心裡第一個浮現的念頭是什麼？</h3>
+          </header>
+          <div>
+            <!-- COMPONENT: typography-body -->
+            <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">把此刻的念頭寫在卡片上，寄出後讓情緒慢慢沉澱。</p>
+          </div>
+          <footer class="pt-gutter-xs flex items-center justify-between gap-gutter-sm">
+            <!-- COMPONENT: button-with-icon -->
+            <button id="btn-open-letter" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm min-h-[44px] rounded-full bg-light-primary text-light-on-primary font-label text-label-lg shadow-sm hover:bg-light-primary-container active:scale-95 transition-transform duration-state-change ease-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">edit_note</span>
+              <span data-design-text-token="label-lg">寫下這封信</span>
+            </button>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">約 2 分鐘</span>
+          </footer>
+        </article>
+      </section>
+
+      <!-- 2. Scenario Branching Game Card -->
+      <section aria-labelledby="section-scenario-game" class="flex flex-col gap-gutter-sm">
+        <h2 id="section-scenario-game" data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">情境練習 · 走向不同結局</h2>
+
+        <!-- COMPONENT: card-interactive -->
+        <a href="#scenario-night-message" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="bg-light-surface-container-low text-light-on-surface rounded-lg p-gutter-lg border border-light-outline-variant/40 hover:bg-light-surface-container transition-colors duration-state-change ease-state-change flex flex-col gap-gutter-sm">
+          <header class="flex items-center justify-between gap-gutter-sm">
+            <span data-design-text-token="label-sm" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm">
+              <span class="material-symbols-outlined text-[14px]" aria-hidden="true">fork_right</span>
+              <span data-design-text-token="label-sm">3 個可能結局</span>
+            </span>
+            <span class="material-symbols-outlined text-light-secondary text-[20px]" aria-hidden="true">arrow_forward</span>
+          </header>
+          <div class="flex flex-col gap-gutter-xs pt-gutter-xs">
+            <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface">《深夜的已讀不回》</h3>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">面對突如其來的沉默，你的每次回應都會悄悄改變這段對話的走向。</p>
+          </div>
+        </a>
+      </section>
+
+      <!-- 3. Wednesday Tarot Day Card -->
+      <section aria-labelledby="section-wednesday-tarot" class="flex flex-col gap-gutter-sm">
+        <h2 id="section-wednesday-tarot" data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">週三限定 · 關係塔羅</h2>
+
+        <!-- COMPONENT: card-interactive -->
+        <a href="#wednesday-tarot" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="bg-light-surface-container-low text-light-on-surface rounded-lg p-gutter-lg border border-light-outline-variant/40 hover:bg-light-surface-container transition-colors duration-state-change ease-state-change flex flex-col gap-gutter-sm">
+          <header class="flex items-center justify-between gap-gutter-sm">
+            <span data-design-text-token="label-sm" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-light-surface-variant text-light-on-surface-variant font-label text-label-sm">
+              <span class="material-symbols-outlined text-[14px]" aria-hidden="true">auto_awesome</span>
+              <span data-design-text-token="label-sm">花瓣展開牌陣</span>
+            </span>
+            <span class="material-symbols-outlined text-light-primary text-[20px]" aria-hidden="true">arrow_forward</span>
+          </header>
+          <div class="flex flex-col gap-gutter-xs pt-gutter-xs">
+            <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface">星期三塔羅日</h3>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">憑直覺從展開的牌陣中選一張，領取今日的關係指引與週三小練習。</p>
+          </div>
+        </a>
+      </section>
+
+      <!-- 4. Recent Mailbox Note -->
+      <section aria-labelledby="section-recent-mail" class="flex flex-col gap-gutter-sm">
+        <h2 id="section-recent-mail" data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">近期信箱紀錄</h2>
+
+        <!-- COMPONENT: card-elevated -->
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-light-surface-container-lowest text-light-on-surface rounded-lg p-gutter-lg border border-light-outline-variant/40 shadow-sm flex flex-col gap-gutter-sm">
+          <header class="flex items-center justify-between gap-gutter-sm">
+            <h3 data-design-text-token="title-md" class="font-headline text-title-md text-light-on-surface">給自己的安心回信</h3>
+            <p data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">2026.12.01</p>
+          </header>
+          <div>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">「其實我擔心的不是他沒有馬上回，而是自己是不是不夠重要。」</p>
+          </div>
+        </article>
+      </section>
+
+    </main>
+
+    <!-- Minimal Bottom Tab Navigation -->
+    <nav aria-label="主要導覽" class="fixed bottom-0 left-0 right-0 z-30 bg-light-surface-container-lowest border-t border-light-outline-variant/40">
+      <div class="max-w-md mx-auto grid grid-cols-3 h-16 items-center px-gutter-md">
+        <a href="#home" aria-current="page" class="flex flex-col items-center justify-center gap-gutter-xs text-light-primary">
+          <span class="material-symbols-outlined text-[22px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">home</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">首頁</span>
+        </a>
+        <a href="#mailbox" class="flex flex-col items-center justify-center gap-gutter-xs text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[22px]" aria-hidden="true">mail</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">信箱紀錄</span>
+        </a>
+        <a href="#stories" class="flex flex-col items-center justify-center gap-gutter-xs text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[22px]" aria-hidden="true">auto_stories</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm">情境故事</span>
+        </a>
+      </div>
+    </nav>
+
+  </div>
+
+  <!-- Interactive Postcard Writing Sheet (Hidden by default) -->
+  <div id="letter-modal" class="fixed inset-0 z-50 hidden items-end sm:items-center justify-center bg-light-on-surface/40 p-gutter-md" role="dialog" aria-modal="true" aria-labelledby="modal-question-title">
+    <div id="letter-card-sheet" class="w-full max-w-md bg-light-surface-container-lowest rounded-xl p-gutter-lg border border-light-outline-variant/50 shadow-lg flex flex-col gap-gutter-md">
+      <div class="flex items-center justify-between gap-gutter-sm">
+        <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary">今日信箋</span>
+        <button id="btn-close-letter" type="button" aria-label="收起信紙" class="inline-flex items-center justify-center w-10 h-10 rounded-full text-light-on-surface-variant hover:bg-light-surface-container-low">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">close</span>
+        </button>
+      </div>
+      <div id="letter-compose-view" class="flex flex-col gap-gutter-md">
+        <h3 id="modal-question-title" data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">當對方晚回訊息時，你心裡第一個浮現的念頭是什麼？</h3>
+        <textarea id="letter-input" rows="4" placeholder="在卡片上寫下此刻最真實的感受..." class="w-full rounded bg-light-surface-container-low border border-light-outline-variant/50 p-gutter-md font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-0"></textarea>
+        <div class="flex items-center justify-end gap-gutter-sm">
+          <button id="btn-send-letter" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm min-h-[44px] rounded-full bg-light-primary text-light-on-primary font-label text-label-lg shadow-sm hover:bg-light-primary-container active:scale-95 transition-transform duration-state-change ease-state-change">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">send</span>
+            <span data-design-text-token="label-lg">封蠟寄出</span>
+          </button>
+        </div>
+      </div>
+
+      <div id="letter-echo-view" class="hidden flex-col gap-gutter-md py-gutter-sm">
+        <div class="inline-flex items-center gap-gutter-sm text-light-primary">
+          <span class="material-symbols-outlined text-[22px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">mark_email_read</span>
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">信已封蠟寄出 · 收到一段回音</span>
+        </div>
+        <p data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface text-balance">
+          「你害怕的不是訊息太晚，而是怕自己不被放在心上。」
+        </p>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+          對方還沒回覆的這段空白，並不代表你的價值減少；先替自己留一點安穩的呼吸空間。
+        </p>
+        <div class="flex items-center justify-end gap-gutter-sm pt-gutter-xs">
+          <a href="../letter-echo/LetterSendAndEcho.html" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm min-h-[44px] rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-lg hover:bg-light-surface-container-high transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">查看完整回音</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const prompts = [
+      {
+        tag: "依附與安全感",
+        question: "當對方晚回訊息時，你心裡第一個浮現的念頭是什麼？"
+      },
+      {
+        tag: "界線與表達",
+        question: "在親密關係裡，哪一句心裡話你總是想說卻又吞了回去？"
+      },
+      {
+        tag: "自我安頓",
+        question: "上次感到被好好接住，是因為對方做了什麼微小的舉動？"
+      }
+    ];
+    let currentPromptIndex = 0;
+
+    const refreshBtn = document.getElementById("btn-refresh-prompt");
+    const promptTag = document.getElementById("prompt-tag");
+    const promptQuestion = document.getElementById("prompt-question");
+    const modalQuestionTitle = document.getElementById("modal-question-title");
+    const openLetterBtn = document.getElementById("btn-open-letter");
+    const closeLetterBtn = document.getElementById("btn-close-letter");
+    const sendLetterBtn = document.getElementById("btn-send-letter");
+    const letterModal = document.getElementById("letter-modal");
+    const letterSheet = document.getElementById("letter-card-sheet");
+    const composeView = document.getElementById("letter-compose-view");
+    const echoView = document.getElementById("letter-echo-view");
+
+    refreshBtn.addEventListener("click", () => {
+      currentPromptIndex = (currentPromptIndex + 1) % prompts.length;
+      const next = prompts[currentPromptIndex];
+      promptTag.textContent = next.tag;
+      promptQuestion.textContent = next.question;
+      modalQuestionTitle.textContent = next.question;
+    });
+
+    openLetterBtn.addEventListener("click", () => {
+      letterSheet.classList.remove("animate-letter-send");
+      composeView.classList.remove("hidden");
+      composeView.classList.add("flex");
+      echoView.classList.add("hidden");
+      echoView.classList.remove("flex");
+      letterModal.classList.remove("hidden");
+      letterModal.classList.add("flex");
+    });
+
+    closeLetterBtn.addEventListener("click", () => {
+      letterModal.classList.add("hidden");
+      letterModal.classList.remove("flex");
+    });
+
+    sendLetterBtn.addEventListener("click", () => {
+      letterSheet.classList.add("animate-letter-send");
+      setTimeout(() => {
+        letterSheet.classList.remove("animate-letter-send");
+        composeView.classList.add("hidden");
+        composeView.classList.remove("flex");
+        echoView.classList.remove("hidden");
+        echoView.classList.add("flex");
+        document.getElementById("letter-input").value = "";
+      }, 650);
+    });
+  </script>
+
+
+
+</body></html>

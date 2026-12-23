@@ -1,0 +1,307 @@
+@import "tailwindcss";
+
+@theme {
+  /* Color Palette — Stitch Autumn Letter Design System */
+  --color-accent: #D99B52;
+  --color-light-primary: #9C3F09;
+  --color-light-on-primary: #FFFFFF;
+  --color-light-primary-container: #BC5722;
+  --color-light-on-primary-container: #FFFBFF;
+  --color-light-secondary: #556343;
+  --color-light-on-secondary: #FFFFFF;
+  --color-light-secondary-container: #D5E6BD;
+  --color-light-on-secondary-container: #596747;
+  --color-light-tertiary: #006482;
+  --color-light-on-tertiary: #FFFFFF;
+  --color-light-tertiary-container: #007EA3;
+  --color-light-on-tertiary-container: #FBFDFF;
+  --color-light-error: #BA1A1A;
+  --color-light-on-error: #FFFFFF;
+  --color-light-error-container: #FFDAD6;
+  --color-light-on-error-container: #93000A;
+  --color-light-background: #FDF9F1;
+  --color-light-on-background: #1C1C17;
+  --color-light-surface: #FDF9F1;
+  --color-light-surface-dim: #DDDAD2;
+  --color-light-surface-bright: #FDF9F1;
+  --color-light-surface-container-lowest: #FFFFFF;
+  --color-light-surface-container-low: #F7F3EB;
+  --color-light-surface-container: #F1EDE6;
+  --color-light-surface-container-high: #ECE8E0;
+  --color-light-surface-container-highest: #E6E2DA;
+  --color-light-on-surface: #1C1C17;
+  --color-light-surface-variant: #FADCD1;
+  --color-light-on-surface-variant: #56423A;
+  --color-light-outline: #8A7268;
+  --color-light-outline-variant: #DDC1B5;
+  --color-light-inverse-surface: #31302B;
+  --color-light-inverse-on-surface: #F4F0E8;
+  --color-light-inverse-primary: #FFB595;
+
+  /* Typography */
+  --font-display: "Noto Serif TC", serif;
+  --font-headline: "Noto Serif TC", serif;
+  --font-title: "Noto Sans TC", sans-serif;
+  --font-body: "Noto Sans TC", sans-serif;
+  --font-label: "Noto Sans TC", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+
+  /* Spacing tokens */
+  --spacing-gutter-xs: 4px;
+  --spacing-gutter-sm: 8px;
+  --spacing-gutter-md: 16px;
+  --spacing-gutter-lg: 24px;
+  --spacing-gutter-xl: 32px;
+  --spacing-section: 40px;
+  --spacing-page-margin: 20px;
+
+  /* Radii tokens */
+  --radius-sm: 8px;
+  --radius-md: 16px;
+  --radius-lg: 20px;
+  --radius-xl: 28px;
+  --radius-full: 9999px;
+
+  /* Font size scale */
+  --text-display-lg: 36px;
+  --text-display-lg--line-height: 44px;
+  --text-display-lg--letter-spacing: -0.5px;
+  --text-display-lg--font-weight: 700;
+
+  --text-display-lg-mobile: 28px;
+  --text-display-lg-mobile--line-height: 36px;
+  --text-display-lg-mobile--letter-spacing: -0.25px;
+  --text-display-lg-mobile--font-weight: 700;
+
+  --text-headline-lg: 28px;
+  --text-headline-lg--line-height: 36px;
+  --text-headline-lg--letter-spacing: -0.25px;
+  --text-headline-lg--font-weight: 700;
+
+  --text-headline-md: 22px;
+  --text-headline-md--line-height: 30px;
+  --text-headline-md--letter-spacing: 0px;
+  --text-headline-md--font-weight: 600;
+
+  --text-title-lg: 18px;
+  --text-title-lg--line-height: 26px;
+  --text-title-lg--letter-spacing: 0px;
+  --text-title-lg--font-weight: 700;
+
+  --text-title-md: 16px;
+  --text-title-md--line-height: 24px;
+  --text-title-md--letter-spacing: 0px;
+  --text-title-md--font-weight: 600;
+
+  --text-body-lg: 16px;
+  --text-body-lg--line-height: 26px;
+  --text-body-lg--letter-spacing: 0.2px;
+  --text-body-lg--font-weight: 400;
+
+  --text-body-md: 14px;
+  --text-body-md--line-height: 22px;
+  --text-body-md--letter-spacing: 0.2px;
+  --text-body-md--font-weight: 400;
+
+  --text-label-lg: 14px;
+  --text-label-lg--line-height: 20px;
+  --text-label-lg--letter-spacing: 0.25px;
+  --text-label-lg--font-weight: 600;
+
+  --text-label-sm: 12px;
+  --text-label-sm--line-height: 16px;
+  --text-label-sm--letter-spacing: 0.3px;
+  --text-label-sm--font-weight: 500;
+
+  --text-mono-sm: 12px;
+  --text-mono-sm--line-height: 16px;
+  --text-mono-sm--letter-spacing: 0.5px;
+  --text-mono-sm--font-weight: 500;
+
+  /* Transitions */
+  --transition-duration-state-change: 150ms;
+  --transition-duration-surface-enter: 320ms;
+  --transition-duration-surface-exit: 200ms;
+  --transition-duration-letter-send: 650ms;
+  --ease-state-change: ease-out;
+  --ease-surface-enter: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-surface-exit: cubic-bezier(0.4, 0, 1, 1);
+  --ease-letter-send: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.material-symbols-outlined {
+  font-family: "Material Symbols Outlined";
+  font-weight: normal;
+  font-style: normal;
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  line-height: 1 !important;
+  box-sizing: content-box;
+  overflow: hidden;
+  white-space: nowrap;
+  direction: ltr;
+  vertical-align: middle;
+  font-feature-settings: "liga";
+  -webkit-font-smoothing: antialiased;
+}
+
+.ms-filled {
+  font-variation-settings: "FILL" 1;
+}
+
+/* Letter Modal Fly Out */
+@keyframes letterFlyOut {
+  0% { transform: translateY(0) scale(1); opacity: 1; }
+  40% { transform: translateY(-16px) scale(0.95); opacity: 0.95; }
+  100% { transform: translateY(-140px) scale(0.75); opacity: 0; }
+}
+.animate-letter-send {
+  animation: letterFlyOut 650ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+/* LetterCompose Animations */
+@keyframes cardSlideIntoPocket {
+  0% { transform: translateY(0) scale(1); opacity: 1; }
+  50% { transform: translateY(42px) scale(0.86); opacity: 0.9; }
+  100% { transform: translateY(84px) scale(0.7); opacity: 0; }
+}
+@keyframes sealPress {
+  0% { transform: scale(1.8); opacity: 0; }
+  65% { transform: scale(0.92); opacity: 1; }
+  100% { transform: scale(1); opacity: 1; }
+}
+@keyframes envelopeFlyAway {
+  0% { transform: translateY(0) scale(1); opacity: 1; }
+  35% { transform: translateY(-12px) scale(1.03); opacity: 1; }
+  100% { transform: translateY(-160px) scale(0.78); opacity: 0; }
+}
+.anim-slide-in {
+  animation: cardSlideIntoPocket 720ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+.anim-seal-press {
+  animation: sealPress 420ms cubic-bezier(0.22, 1, 0.36, 1) 420ms both;
+}
+.anim-fly-away {
+  animation: envelopeFlyAway 820ms cubic-bezier(0.22, 1, 0.36, 1) 800ms forwards;
+}
+
+/* LetterEcho Animations */
+@keyframes slipIntoEnvelope {
+  0% { transform: translateY(-28px) scale(0.96); opacity: 0.9; }
+  45% { transform: translateY(0) scale(1); opacity: 1; }
+  100% { transform: translateY(14px) scale(0.94); opacity: 0; }
+}
+@keyframes waxStampPop {
+  0% { transform: scale(1.6); opacity: 0; }
+  60% { transform: scale(0.92); opacity: 1; }
+  100% { transform: scale(1); opacity: 1; }
+}
+@keyframes envelopeGlide {
+  0% { transform: translateY(0) scale(1); opacity: 1; }
+  55% { transform: translateY(-8px) scale(1.02); opacity: 1; }
+  100% { transform: translateY(0) scale(1); opacity: 1; }
+}
+@keyframes echoReveal {
+  0% { transform: translateY(12px); opacity: 0; }
+  100% { transform: translateY(0); opacity: 1; }
+}
+.anim-slip {
+  animation: slipIntoEnvelope 900ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+.anim-wax {
+  animation: waxStampPop 550ms cubic-bezier(0.22, 1, 0.36, 1) 450ms both;
+}
+.anim-glide {
+  animation: envelopeGlide 1100ms cubic-bezier(0.22, 1, 0.36, 1) 700ms both;
+}
+.anim-echo {
+  animation: echoReveal 500ms cubic-bezier(0.22, 1, 0.36, 1) 900ms both;
+}
+
+/* Gentle Screen Entrance */
+@keyframes pageFadeIn {
+  0% { opacity: 0; transform: translateY(6px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+.anim-page-in {
+  animation: pageFadeIn 260ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+/* Tarot Flower Fan Animations */
+@keyframes fanBloom {
+  0% { transform: rotate(0deg) translateY(20px) scale(0.92); opacity: 0; }
+  100% { transform: rotate(var(--fan-angle, 0deg)) translateY(var(--fan-y, 0px)) scale(1); opacity: 1; }
+}
+@keyframes tarotReveal {
+  0% { transform: scale(0.92) rotateY(65deg); opacity: 0; }
+  100% { transform: scale(1) rotateY(0deg); opacity: 1; }
+}
+.tarot-fan-card {
+  position: absolute;
+  bottom: 42px;
+  left: 50%;
+  width: 72px;
+  height: 116px;
+  margin-left: -36px;
+  transform-origin: 50% 210px;
+  transform: rotate(var(--fan-angle, 0deg)) translateY(var(--fan-y, 0px));
+  animation: fanBloom 620ms cubic-bezier(0.22, 1, 0.36, 1) var(--fan-delay, 0ms) both;
+  transition: transform 180ms ease-out;
+}
+.tarot-fan-card:hover,
+.tarot-fan-card:focus-visible {
+  transform: rotate(var(--fan-angle, 0deg)) translateY(calc(var(--fan-y, 0px) - 16px)) scale(1.06);
+  z-index: 30 !important;
+}
+.anim-tarot-reveal {
+  animation: tarotReveal 480ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+/* Pink Petal Confetti (Wedding Ending) */
+@keyframes pinkPetalFall {
+  0% {
+    transform: translate3d(0, -10vh, 0) rotate(0deg) scale(0.9);
+    opacity: 0;
+  }
+  12% { opacity: 0.95; }
+  50% {
+    transform: translate3d(28px, 50vh, 0) rotate(190deg) scale(1);
+    opacity: 0.9;
+  }
+  100% {
+    transform: translate3d(-24px, 108vh, 0) rotate(400deg) scale(0.85);
+    opacity: 0;
+  }
+}
+.pink-petal {
+  position: fixed;
+  top: -24px;
+  border-radius: 75% 25% 75% 25%;
+  pointer-events: none;
+  animation: pinkPetalFall var(--fall-dur, 4200ms) cubic-bezier(0.25, 0.46, 0.45, 0.94) var(--fall-delay, 0ms) forwards;
+}
+.petal-pink-1 { background-color: #F9B8C6; }
+.petal-pink-2 { background-color: #F48FA8; }
+.petal-pink-3 { background-color: #FADADD; }
+.petal-pink-4 { background-color: #EE7A98; }
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-letter-send,
+  .anim-slide-in,
+  .anim-seal-press,
+  .anim-fly-away,
+  .anim-slip,
+  .anim-wax,
+  .anim-glide,
+  .anim-echo,
+  .anim-page-in,
+  .tarot-fan-card,
+  .anim-tarot-reveal,
+  .pink-petal {
+    animation: none !important;
+  }
+  .pink-petal {
+    opacity: 0 !important;
+  }
+}

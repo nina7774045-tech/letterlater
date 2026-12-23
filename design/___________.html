@@ -1,0 +1,474 @@
+<!DOCTYPE html><html lang="zh-Hant"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>秋信 — 星期三塔羅日</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="76058370f1356484===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#D99B52',
+        'light-primary': '#9C3F09',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#BC5722',
+        'light-on-primary-container': '#FFFBFF',
+        'light-secondary': '#556343',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#D5E6BD',
+        'light-on-secondary-container': '#596747',
+        'light-tertiary': '#006482',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#007EA3',
+        'light-on-tertiary-container': '#FBFDFF',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FDF9F1',
+        'light-on-background': '#1C1C17',
+        'light-surface': '#FDF9F1',
+        'light-surface-dim': '#DDDAD2',
+        'light-surface-bright': '#FDF9F1',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F7F3EB',
+        'light-surface-container': '#F1EDE6',
+        'light-surface-container-high': '#ECE8E0',
+        'light-surface-container-highest': '#E6E2DA',
+        'light-on-surface': '#1C1C17',
+        'light-surface-variant': '#FADCD1',
+        'light-on-surface-variant': '#56423A',
+        'light-outline': '#8A7268',
+        'light-outline-variant': '#DDC1B5',
+        'light-inverse-surface': '#31302B',
+        'light-inverse-on-surface': '#F4F0E8',
+        'light-inverse-primary': '#FFB595',
+        'dark-primary': '#FFB595',
+        'dark-on-primary': '#571E00',
+        'dark-primary-container': '#E0723B',
+        'dark-on-primary-container': '#200700',
+        'dark-secondary': '#BCCCA5',
+        'dark-on-secondary': '#273418',
+        'dark-secondary-container': '#3D4B2D',
+        'dark-on-secondary-container': '#ABBB94',
+        'dark-tertiary': '#73D2FC',
+        'dark-on-tertiary': '#003547',
+        'dark-tertiary-container': '#329BC3',
+        'dark-on-tertiary-container': '#001119',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#14130F',
+        'dark-on-background': '#E6E2DA',
+        'dark-surface': '#14130F',
+        'dark-surface-dim': '#14130F',
+        'dark-surface-bright': '#3A3934',
+        'dark-surface-container-lowest': '#0F0E0A',
+        'dark-surface-container-low': '#1C1C17',
+        'dark-surface-container': '#20201B',
+        'dark-surface-container-high': '#2B2A25',
+        'dark-surface-container-highest': '#363530',
+        'dark-on-surface': '#E6E2DA',
+        'dark-surface-variant': '#56423A',
+        'dark-on-surface-variant': '#DDC1B5',
+        'dark-outline': '#A58B81',
+        'dark-outline-variant': '#56423A',
+        'dark-inverse-surface': '#E6E2DA',
+        'dark-inverse-on-surface': '#31302B',
+        'dark-inverse-primary': '#9F420C',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '28px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'display': ['"Noto Serif TC"', 'sans-serif'],
+        'headline': ['"Noto Serif TC"', 'sans-serif'],
+        'title': ['"Noto Sans TC"', 'sans-serif'],
+        'body': ['"Noto Sans TC"', 'sans-serif'],
+        'label': ['"Noto Sans TC"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0.2px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0.2px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '320ms',
+        'surface-exit': '200ms',
+        'letter-send': '650ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+        'letter-send': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.22, 1, 0.36, 1)',
+        'surface-exit': 'cubic-bezier(0.4, 0, 1, 1)',
+        'letter-send': 'cubic-bezier(0.22, 1, 0.36, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500&amp;family=Noto+Sans+TC:wght@400;500;600;700&amp;family=Noto+Serif+TC:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+
+    @keyframes fanBloom {
+      0% { transform: rotate(0deg) translateY(20px) scale(0.92); opacity: 0; }
+      100% { transform: rotate(var(--fan-angle, 0deg)) translateY(var(--fan-y, 0px)) scale(1); opacity: 1; }
+    }
+
+    @keyframes tarotReveal {
+      0% { transform: scale(0.92) rotateY(65deg); opacity: 0; }
+      100% { transform: scale(1) rotateY(0deg); opacity: 1; }
+    }
+
+    .tarot-fan-card {
+      position: absolute;
+      bottom: 42px;
+      left: 50%;
+      width: 72px;
+      height: 116px;
+      margin-left: -36px;
+      transform-origin: 50% 210px;
+      transform: rotate(var(--fan-angle, 0deg)) translateY(var(--fan-y, 0px));
+      animation: fanBloom 620ms cubic-bezier(0.22, 1, 0.36, 1) var(--fan-delay, 0ms) both;
+      transition: transform 180ms ease-out;
+    }
+
+    .tarot-fan-card:hover,
+    .tarot-fan-card:focus-visible {
+      transform: rotate(var(--fan-angle, 0deg)) translateY(calc(var(--fan-y, 0px) - 16px)) scale(1.06);
+      z-index: 30 !important;
+    }
+
+    .anim-tarot-reveal {
+      animation: tarotReveal 480ms cubic-bezier(0.22, 1, 0.36, 1) both;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .tarot-fan-card, .anim-tarot-reveal {
+        animation: none !important;
+      }
+    }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+
+  <div class="min-h-screen max-w-md mx-auto bg-light-surface flex flex-col justify-between pb-gutter-xl">
+
+    <!-- Contextual Header -->
+    <header class="px-page-margin pt-gutter-lg pb-gutter-md flex items-center justify-between gap-gutter-sm">
+      <!-- COMPONENT: button-icon -->
+      <button id="btn-reset-tarot" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="重新展開牌陣" class="inline-flex items-center justify-center w-11 h-11 rounded-full bg-light-surface-container-low text-light-on-surface-variant border border-light-outline-variant/50 hover:bg-light-surface-container active:scale-95 transition-transform duration-state-change ease-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+        <span class="material-symbols-outlined text-[20px]" aria-hidden="true">replay</span>
+      </button>
+
+      <div class="flex flex-col items-center">
+        <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary">週三限定 · 關係指引</span>
+        <h1 data-design-text-token="title-md" class="font-headline text-title-md text-light-on-surface">星期三塔羅日</h1>
+      </div>
+
+      <span class="w-11 h-11" aria-hidden="true"></span>
+    </header>
+
+    <!-- Main Content -->
+    <main class="px-page-margin flex flex-col gap-gutter-lg flex-1 justify-center">
+
+      <!-- Intro Prompt -->
+      <section class="flex flex-col items-center text-center gap-gutter-xs">
+        <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums">WEDNESDAY · 12.02</span>
+        <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface text-balance">
+          靜下心想著這段關係，從花瓣牌陣中任選一張
+        </h2>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+          整疊牌已為你像花朵般展開，憑直覺輕觸其中一張，翻開今天的關係訊息。
+        </p>
+      </section>
+
+      <!-- Flower Fan Tarot Deck Stage -->
+      <section id="tarot-deck-stage" aria-label="展開的塔羅牌陣" class="flex flex-col items-center gap-gutter-md hidden">
+        <div id="fan-container" class="relative w-full h-64 overflow-hidden rounded-xl bg-light-surface-container-low border border-light-outline-variant/40"><button type="button" aria-label="抽取第 1 張塔羅牌" class="tarot-fan-card rounded bg-light-surface-container-lowest border border-light-outline-variant shadow-sm p-1.5 flex flex-col items-center justify-between focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary" style="--fan-angle: -42.5deg; --fan-y: 27.500000000000004px; --fan-delay: 0ms; z-index: 1;">
+          <div class="w-full h-full rounded-sm bg-light-surface-variant/80 border border-light-outline-variant/50 flex flex-col items-center justify-center gap-1">
+            <span class="material-symbols-outlined text-light-primary text-[18px]" aria-hidden="true">auto_awesome</span>
+          </div>
+        </button><button type="button" aria-label="抽取第 2 張塔羅牌" class="tarot-fan-card rounded bg-light-surface-container-lowest border border-light-outline-variant shadow-sm p-1.5 flex flex-col items-center justify-between focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary" style="--fan-angle: -34deg; --fan-y: 17.6px; --fan-delay: 35ms; z-index: 2;">
+          <div class="w-full h-full rounded-sm bg-light-secondary-container/70 border border-light-outline-variant/50 flex flex-col items-center justify-center gap-1">
+            <span class="material-symbols-outlined text-light-secondary text-[18px]" aria-hidden="true">spa</span>
+          </div>
+        </button><button type="button" aria-label="抽取第 3 張塔羅牌" class="tarot-fan-card rounded bg-light-surface-container-lowest border border-light-outline-variant shadow-sm p-1.5 flex flex-col items-center justify-between focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary" style="--fan-angle: -25.5deg; --fan-y: 9.9px; --fan-delay: 70ms; z-index: 3;">
+          <div class="w-full h-full rounded-sm bg-light-surface-variant/80 border border-light-outline-variant/50 flex flex-col items-center justify-center gap-1">
+            <span class="material-symbols-outlined text-light-primary text-[18px]" aria-hidden="true">auto_awesome</span>
+          </div>
+        </button><button type="button" aria-label="抽取第 4 張塔羅牌" class="tarot-fan-card rounded bg-light-surface-container-lowest border border-light-outline-variant shadow-sm p-1.5 flex flex-col items-center justify-between focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary" style="--fan-angle: -17deg; --fan-y: 4.4px; --fan-delay: 105ms; z-index: 4;">
+          <div class="w-full h-full rounded-sm bg-light-secondary-container/70 border border-light-outline-variant/50 flex flex-col items-center justify-center gap-1">
+            <span class="material-symbols-outlined text-light-secondary text-[18px]" aria-hidden="true">spa</span>
+          </div>
+        </button><button type="button" aria-label="抽取第 5 張塔羅牌" class="tarot-fan-card rounded bg-light-surface-container-lowest border border-light-outline-variant shadow-sm p-1.5 flex flex-col items-center justify-between focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary" style="--fan-angle: -8.5deg; --fan-y: 1.1px; --fan-delay: 140ms; z-index: 5;">
+          <div class="w-full h-full rounded-sm bg-light-surface-variant/80 border border-light-outline-variant/50 flex flex-col items-center justify-center gap-1">
+            <span class="material-symbols-outlined text-light-primary text-[18px]" aria-hidden="true">auto_awesome</span>
+          </div>
+        </button><button type="button" aria-label="抽取第 6 張塔羅牌" class="tarot-fan-card rounded bg-light-surface-container-lowest border border-light-outline-variant shadow-sm p-1.5 flex flex-col items-center justify-between focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary" style="--fan-angle: 0deg; --fan-y: 0px; --fan-delay: 175ms; z-index: 6;">
+          <div class="w-full h-full rounded-sm bg-light-secondary-container/70 border border-light-outline-variant/50 flex flex-col items-center justify-center gap-1">
+            <span class="material-symbols-outlined text-light-secondary text-[18px]" aria-hidden="true">spa</span>
+          </div>
+        </button><button type="button" aria-label="抽取第 7 張塔羅牌" class="tarot-fan-card rounded bg-light-surface-container-lowest border border-light-outline-variant shadow-sm p-1.5 flex flex-col items-center justify-between focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary" style="--fan-angle: 8.5deg; --fan-y: 1.1px; --fan-delay: 210ms; z-index: 7;">
+          <div class="w-full h-full rounded-sm bg-light-surface-variant/80 border border-light-outline-variant/50 flex flex-col items-center justify-center gap-1">
+            <span class="material-symbols-outlined text-light-primary text-[18px]" aria-hidden="true">auto_awesome</span>
+          </div>
+        </button><button type="button" aria-label="抽取第 8 張塔羅牌" class="tarot-fan-card rounded bg-light-surface-container-lowest border border-light-outline-variant shadow-sm p-1.5 flex flex-col items-center justify-between focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary" style="--fan-angle: 17deg; --fan-y: 4.4px; --fan-delay: 245ms; z-index: 8;">
+          <div class="w-full h-full rounded-sm bg-light-secondary-container/70 border border-light-outline-variant/50 flex flex-col items-center justify-center gap-1">
+            <span class="material-symbols-outlined text-light-secondary text-[18px]" aria-hidden="true">spa</span>
+          </div>
+        </button><button type="button" aria-label="抽取第 9 張塔羅牌" class="tarot-fan-card rounded bg-light-surface-container-lowest border border-light-outline-variant shadow-sm p-1.5 flex flex-col items-center justify-between focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary" style="--fan-angle: 25.5deg; --fan-y: 9.9px; --fan-delay: 280ms; z-index: 9;">
+          <div class="w-full h-full rounded-sm bg-light-surface-variant/80 border border-light-outline-variant/50 flex flex-col items-center justify-center gap-1">
+            <span class="material-symbols-outlined text-light-primary text-[18px]" aria-hidden="true">auto_awesome</span>
+          </div>
+        </button><button type="button" aria-label="抽取第 10 張塔羅牌" class="tarot-fan-card rounded bg-light-surface-container-lowest border border-light-outline-variant shadow-sm p-1.5 flex flex-col items-center justify-between focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary" style="--fan-angle: 34deg; --fan-y: 17.6px; --fan-delay: 315ms; z-index: 10;">
+          <div class="w-full h-full rounded-sm bg-light-secondary-container/70 border border-light-outline-variant/50 flex flex-col items-center justify-center gap-1">
+            <span class="material-symbols-outlined text-light-secondary text-[18px]" aria-hidden="true">spa</span>
+          </div>
+        </button><button type="button" aria-label="抽取第 11 張塔羅牌" class="tarot-fan-card rounded bg-light-surface-container-lowest border border-light-outline-variant shadow-sm p-1.5 flex flex-col items-center justify-between focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary" style="--fan-angle: 42.5deg; --fan-y: 27.500000000000004px; --fan-delay: 350ms; z-index: 11;">
+          <div class="w-full h-full rounded-sm bg-light-surface-variant/80 border border-light-outline-variant/50 flex flex-col items-center justify-center gap-1">
+            <span class="material-symbols-outlined text-light-primary text-[18px]" aria-hidden="true">auto_awesome</span>
+          </div>
+        </button></div>
+        <button id="btn-shuffle-fan" type="button" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs min-h-[36px] rounded-full bg-light-surface-container-low text-light-on-surface-variant border border-light-outline-variant/60 font-label text-label-sm hover:bg-light-surface-container transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-[16px]" aria-hidden="true">shuffle</span>
+          <span data-design-text-token="label-sm">重新洗牌展開</span>
+        </button>
+      </section>
+
+      <!-- Revealed Tarot Card Result -->
+      <section id="tarot-result-stage" aria-live="polite" class="flex-col gap-gutter-md flex">
+        <!-- COMPONENT: card-elevated -->
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="anim-tarot-reveal bg-light-surface-container-lowest text-light-on-surface rounded-lg p-gutter-lg border border-light-outline-variant/50 shadow-sm flex flex-col gap-gutter-md">
+          <header class="flex items-center justify-between gap-gutter-sm">
+            <span id="tarot-arcana-tag" data-design-text-token="label-sm" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-light-surface-variant text-light-on-surface-variant font-label text-label-sm">
+              <span class="material-symbols-outlined text-[14px]" aria-hidden="true">auto_awesome</span>
+              <span id="tarot-card-name" data-design-text-token="label-sm">II · 女祭司（正位）</span>
+            </span>
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-on-surface-variant">週三塔羅</span>
+          </header>
+
+          <!-- Drawn Tarot Card Illustration -->
+          <div class="flex justify-center py-gutter-xs">
+            <div id="tarot-art-frame" class="w-32 h-48 rounded-md bg-light-surface-container-low border border-light-outline-variant/60 shadow-sm p-gutter-sm flex flex-col items-center justify-between">
+              <span id="tarot-art-roman" data-design-text-token="mono-sm" class="font-mono text-mono-sm text-light-primary">II</span>
+              <div id="tarot-art-svg" class="w-20 h-24 flex items-center justify-center"><svg viewBox="0 0 80 96" class="w-full h-full" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M46 22C34 24 26 35 26 48C26 61 34 72 46 74C38 69 35 59 35 48C35 37 38 27 46 22Z" fill="#FADCD1" stroke="#9C3F09" stroke-width="1.8"></path>
+          <circle cx="52" cy="48" r="4" fill="#556343"></circle>
+        </svg></div>
+              <span id="tarot-art-label" data-design-text-token="label-sm" class="font-headline text-label-sm text-light-on-surface">女祭司</span>
+            </div>
+          </div>
+
+          <h3 id="tarot-headline" data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface text-balance text-center">不用急著向外界找答案，<div>你心裡的直覺已經很清楚。</div></h3>
+
+          <p id="tarot-meaning" data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">有時候我們反覆詢問自己「他是不是不夠愛我」，其實只是累了。女祭司牌邀請你安靜下來，聽聽內在真正需要的是什麼。</p>
+
+          <div class="rounded bg-light-surface-container-low border border-light-outline-variant/40 p-gutter-md flex flex-col gap-gutter-xs">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-primary">今日週三小練習</span>
+            <p id="tarot-practice" data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface text-pretty">今晚睡前寫下一件今天讓你覺得安穩的小事，哪怕只是一杯溫熱的飲品。</p>
+          </div>
+        </article>
+
+        <!-- COMPONENT: button-secondary -->
+        <button id="btn-draw-again" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm min-h-[48px] rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-lg hover:bg-light-surface-container-high active:scale-95 transition-transform duration-state-change">
+          <span data-design-text-token="label-lg">收好指引，再抽一張牌</span>
+        </button>
+      </section>
+
+    </main>
+
+  </div>
+
+  <script>
+    const tarotPool = [
+      {
+        roman: "VI",
+        shortName: "戀人",
+        name: "VI · 戀人（正位）",
+        headline: "真正的親密，不是沒有不安，而是願意帶著不安靠近。",
+        meaning: "這張牌提醒你，關係裡的每一次誠實表達，都在替彼此建立更真實的連結。不用急著把焦慮藏起來，試著用溫柔的語氣讓對方看見你的在意。",
+        practice: "今天睡前，把一句「謝謝你今天陪我」或「我剛剛其實有點想你」傳給對方。",
+        svg: `<svg viewBox="0 0 80 96" class="w-full h-full" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="40" cy="24" r="10" fill="#D99B52" fill-opacity="0.35" stroke="#9C3F09" stroke-width="1.8"/>
+          <circle cx="31" cy="58" r="14" stroke="#9C3F09" stroke-width="2"/>
+          <circle cx="49" cy="58" r="14" stroke="#556343" stroke-width="2"/>
+          <path d="M40 10V6M40 42V38M26 24H22M58 24H54" stroke="#9C3F09" stroke-width="1.6" stroke-linecap="round"/>
+        </svg>`
+      },
+      {
+        roman: "XIV",
+        shortName: "節制",
+        name: "XIV · 節制（正位）",
+        headline: "給彼此留一點呼吸的距離，心反而能靠得更近。",
+        meaning: "焦慮常常來自想要立刻確認一切。節制牌邀請你放慢節奏，像把兩杯溫水慢慢調和一樣，讓關係在自然的步調裡流動。",
+        practice: "今天給自己三十分鐘不看訊息的獨處時光，泡一杯熱茶或聽一首喜歡的歌。",
+        svg: `<svg viewBox="0 0 80 96" class="w-full h-full" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M18 32H34L30 48H22L18 32Z" fill="#FADCD1" stroke="#9C3F09" stroke-width="1.8"/>
+          <path d="M46 56H62L58 72H50L46 56Z" fill="#D5E6BD" stroke="#556343" stroke-width="1.8"/>
+          <path d="M32 40C42 40 48 46 52 56" stroke="#D99B52" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="3 3"/>
+        </svg>`
+      },
+      {
+        roman: "XVII",
+        shortName: "星星",
+        name: "XVII · 星星（正位）",
+        headline: "即使暫時沒有答案，你依然在被溫柔守護的路上。",
+        meaning: "當對未來感到迷惘時，星星牌帶來安靜的希望。你不需要今天就把所有問題解決，只要相信自己值得一段安心、長久的陪伴。",
+        practice: "在心裡對自己說三次：「我現在已經做得很好了，我可以慢慢來。」",
+        svg: `<svg viewBox="0 0 80 96" class="w-full h-full" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M40 16L44.5 31.5L60 36L44.5 40.5L40 56L35.5 40.5L20 36L35.5 31.5L40 16Z" fill="#D99B52" fill-opacity="0.4" stroke="#9C3F09" stroke-width="1.8"/>
+          <path d="M14 76C24 68 34 68 40 72C46 76 56 76 66 68" stroke="#556343" stroke-width="2" stroke-linecap="round"/>
+        </svg>`
+      },
+      {
+        roman: "II",
+        shortName: "女祭司",
+        name: "II · 女祭司（正位）",
+        headline: "不用急著向外界找答案，你心裡的直覺已經很清楚。",
+        meaning: "有時候我們反覆詢問自己「他是不是不夠愛我」，其實只是累了。女祭司牌邀請你安靜下來，聽聽內在真正需要的是什麼。",
+        practice: "今晚睡前寫下一件今天讓你覺得安穩的小事，哪怕只是一杯溫熱的飲品。",
+        svg: `<svg viewBox="0 0 80 96" class="w-full h-full" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M46 22C34 24 26 35 26 48C26 61 34 72 46 74C38 69 35 59 35 48C35 37 38 27 46 22Z" fill="#FADCD1" stroke="#9C3F09" stroke-width="1.8"/>
+          <circle cx="52" cy="48" r="4" fill="#556343"/>
+        </svg>`
+      },
+      {
+        roman: "XIX",
+        shortName: "太陽",
+        name: "XIX · 太陽（正位）",
+        headline: "把擔心放回陽光下，很多誤會其實比想像中輕盈。",
+        meaning: "太陽牌帶來坦率與溫暖的能量。與其自己在腦海裡反覆推敲，不如用明亮、直接的方式去確認彼此的想法。",
+        practice: "挑一件你一直想和對方分享的小趣事，今天自然地說給他聽。",
+        svg: `<svg viewBox="0 0 80 96" class="w-full h-full" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="40" cy="48" r="15" fill="#D99B52" fill-opacity="0.45" stroke="#9C3F09" stroke-width="2"/>
+          <path d="M40 20V27M40 69V76M12 48H19M61 48H68M20 28L25 33M55 63L60 68M60 28L55 33M25 63L20 68" stroke="#9C3F09" stroke-width="1.8" stroke-linecap="round"/>
+        </svg>`
+      },
+      {
+        roman: "0",
+        shortName: "愚者",
+        name: "0 · 愚者（正位）",
+        headline: "允許自己帶著一點未知往前走，不必每一步都先保證結果。",
+        meaning: "親密關係本來就沒有標準解答。愚者牌鼓勵你放下對「一定會受傷」的預設，像秋風裡的落葉一樣輕盈地體驗當下。",
+        practice: "今天做一個小小的「不預設結果」的決定，例如主動約對方散步十分鐘。",
+        svg: `<svg viewBox="0 0 80 96" class="w-full h-full" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M24 68C30 46 44 30 60 24C54 42 42 58 24 68Z" fill="#D5E6BD" stroke="#556343" stroke-width="1.8"/>
+          <path d="M24 68C36 56 46 42 54 30" stroke="#9C3F09" stroke-width="1.6" stroke-linecap="round"/>
+        </svg>`
+      }
+    ];
+
+    const fanContainer = document.getElementById("fan-container");
+    const deckStage = document.getElementById("tarot-deck-stage");
+    const resultStage = document.getElementById("tarot-result-stage");
+    const resetTarotBtn = document.getElementById("btn-reset-tarot");
+    const drawAgainBtn = document.getElementById("btn-draw-again");
+    const shuffleFanBtn = document.getElementById("btn-shuffle-fan");
+
+    function buildFlowerFan() {
+      fanContainer.innerHTML = "";
+      const totalCards = 11;
+      for (let i = 0; i < totalCards; i++) {
+        const offset = i - Math.floor(totalCards / 2); // -5 to +5
+        const angle = offset * 8.5; // -42.5deg to +42.5deg flower arc
+        const dropY = Math.abs(offset) * Math.abs(offset) * 1.1;
+
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.setAttribute("aria-label", "抽取第 " + (i + 1) + " 張塔羅牌");
+        btn.className = "tarot-fan-card rounded bg-light-surface-container-lowest border border-light-outline-variant shadow-sm p-1.5 flex flex-col items-center justify-between focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary";
+        btn.style.setProperty("--fan-angle", angle + "deg");
+        btn.style.setProperty("--fan-y", dropY + "px");
+        btn.style.setProperty("--fan-delay", (i * 35) + "ms");
+        btn.style.zIndex = String(i + 1);
+
+        const isSage = i % 2 === 1;
+        btn.innerHTML = `
+          <div class="w-full h-full rounded-sm ${isSage ? "bg-light-secondary-container/70" : "bg-light-surface-variant/80"} border border-light-outline-variant/50 flex flex-col items-center justify-center gap-1">
+            <span class="material-symbols-outlined ${isSage ? "text-light-secondary" : "text-light-primary"} text-[18px]" aria-hidden="true">${isSage ? "spa" : "auto_awesome"}</span>
+          </div>
+        `;
+
+        btn.addEventListener("click", () => {
+          const picked = tarotPool[Math.floor(Math.random() * tarotPool.length)];
+          document.getElementById("tarot-card-name").textContent = picked.name;
+          document.getElementById("tarot-art-roman").textContent = picked.roman;
+          document.getElementById("tarot-art-svg").innerHTML = picked.svg;
+          document.getElementById("tarot-art-label").textContent = picked.shortName;
+          document.getElementById("tarot-headline").textContent = picked.headline;
+          document.getElementById("tarot-meaning").textContent = picked.meaning;
+          document.getElementById("tarot-practice").textContent = picked.practice;
+
+          deckStage.classList.add("hidden");
+          resultStage.classList.remove("hidden");
+          resultStage.classList.add("flex");
+        });
+
+        fanContainer.appendChild(btn);
+      }
+    }
+
+    function resetTarot() {
+      resultStage.classList.add("hidden");
+      resultStage.classList.remove("flex");
+      deckStage.classList.remove("hidden");
+      buildFlowerFan();
+    }
+
+    resetTarotBtn.addEventListener("click", resetTarot);
+    drawAgainBtn.addEventListener("click", resetTarot);
+    shuffleFanBtn.addEventListener("click", buildFlowerFan);
+
+    buildFlowerFan();
+  </script>
+
+
+
+</body></html>
