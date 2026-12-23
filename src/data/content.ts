@@ -1,6 +1,7 @@
 import { DailyPrompt, MailboxEntry, StoryScenario, TarotCard } from '../types';
+import heroImage from '../assets/images/autumn_letter_hero_1798011816162.jpg';
 
-export const HERO_IMAGE_PATH = '/src/assets/images/autumn_letter_hero_1798011816162.jpg';
+export const HERO_IMAGE_PATH = heroImage;
 
 export const DAILY_PROMPTS: DailyPrompt[] = [
   {
